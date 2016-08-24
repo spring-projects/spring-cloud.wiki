@@ -35,3 +35,4 @@ Spring Boot-style starter projects to ease dependency management for consumers o
 === Spring Cloud CLI
 Spring Boot CLI plugin for creating Spring Cloud component applications quickly in Groovy
 
+Spring Cloud Angel builds on Spring Boot 1.2.x, and parts of it (notably the OAuth2 support that moved to Spring Boot) does not work with Spring Boot 1.3.x.

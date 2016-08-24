@@ -15,10 +15,10 @@ See https://projects.spring.io/spring-cloud[projects.spring.io/spring-cloud] for
 
 See the following release notes for upgrade instructions and "new and noteworthy" features:
 
-* Angel
+* - link:Spring-Cloud-Angel-Release-Notes[Angel]
 
-* Brixton
+* - link:Spring-Cloud-Brixton-Release-Notes[Brixton]
 
-* Camden
+* - link:Spring-Cloud-Camden-Release-Notes[Camden]
 
 (TBD: add links above)

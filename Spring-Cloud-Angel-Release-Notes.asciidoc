@@ -37,14 +37,16 @@ Spring Boot CLI plugin for creating Spring Cloud component applications quickly 
 Release train contents:
 
 |===
-|Component|Angel.SR6                   |
+|Component|Angel.SR6                   
 
-|spring-cloud-aws | 1.0.4.RELEASE      |
-|spring-cloud-bus | 1.0.3.RELEASE      |
-|spring-cloud-cli | 1.0.6.RELEASE      |
-|spring-cloud-commons | 1.0.5.RELEASE  |
-|spring-cloud-config | 1.0.4.RELEASE   |
-|spring-cloud-netflix | 1.0.7.RELEASE  |
-|spring-cloud-security | 1.0.3.RELEASE |
-|spring-cloud-starters | 1.0.6.RELEASE |
-|spring-boot            | 1.2.8.RELEASE|
+|spring-cloud-aws | 1.0.4.RELEASE      
+|spring-cloud-bus | 1.0.3.RELEASE      
+|spring-cloud-cli | 1.0.6.RELEASE      
+|spring-cloud-commons | 1.0.5.RELEASE  
+|spring-cloud-config | 1.0.4.RELEASE   
+|spring-cloud-netflix | 1.0.7.RELEASE  
+|spring-cloud-security | 1.0.3.RELEASE 
+|spring-cloud-starters | 1.0.6.RELEASE 
+|spring-boot            | 1.2.8.RELEASE
+
+Parts of Spring Cloud Angel (in particular the OAuth2 features in Spring Cloud Security) do not work with Spring Boot 1.3.x. The best way to consume Spring Boot 1.3.x is via Spring Cloud Brixton.

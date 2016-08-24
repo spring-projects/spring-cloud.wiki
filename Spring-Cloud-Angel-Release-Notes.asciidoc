@@ -49,4 +49,6 @@ Release train contents:
 |spring-cloud-starters | 1.0.6.RELEASE 
 |spring-boot            | 1.2.8.RELEASE
 
+|===
+
 Parts of Spring Cloud Angel (in particular the OAuth2 features in Spring Cloud Security) do not work with Spring Boot 1.3.x. The best way to consume Spring Boot 1.3.x is via Spring Cloud Brixton.

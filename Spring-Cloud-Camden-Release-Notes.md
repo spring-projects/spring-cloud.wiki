@@ -1,4 +1,4 @@
-Spring Cloud Brixton builds on Spring Boot 1.4.x. 
+Spring Cloud Camden builds on Spring Boot 1.4.x. 
 
 # New projects
 

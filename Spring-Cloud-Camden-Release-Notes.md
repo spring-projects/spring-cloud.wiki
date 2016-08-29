@@ -65,7 +65,6 @@ Updated to version `1.2.0.M1`
 
 Notable changes:
 
-- Launcher fixes
-- Options overriding
+- Created launcher (via `spring cloud` cli command)
 
 [All closed issues are here](https://github.com/spring-cloud/spring-cloud-cli/milestone/9?closed=1)

@@ -14,4 +14,15 @@ The migration guide between milestones is available [here](https://github.com/sp
 
 It has the following changes from existing applications
 
-- [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes)
+## Spring Cloud Stream
+
+You can check out the detailed [release notes here](https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes)
+
+## Spring Cloud Netflix 
+
+This release contains mainly 
+
+- Feign upgrade 
+- Zuul fixes
+
+[All issues are here](https://github.com/spring-cloud/spring-cloud-netflix/milestone/22?closed=1) - 

@@ -16,13 +16,56 @@ It has the following changes from existing applications
 
 ## Spring Cloud Stream
 
+Updated to version `Brooklyn.M1`
+
 You can check out the detailed [release notes here](https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes)
+
+## Spring Cloud Bus
+
+Updated to version `1.2.0.M1`.
+
+[All closed issues are here](https://github.com/spring-cloud/spring-cloud-bus/milestone/14?closed=1) 
+
+## Spring Cloud Config
+
+Updated to version `1.2.0.M1`.
+
+Notable changes:
+
+- Documentation updates
+- Placeholder resolution fixes
+
+[All closed issues are here](https://github.com/spring-cloud/spring-cloud-config/milestone/20?closed=1) 
 
 ## Spring Cloud Netflix 
 
-This release contains mainly 
+Updated to version `1.2.0.M1`
+
+Notable changes:
 
 - Feign upgrade 
 - Zuul fixes
 
-[All issues are here](https://github.com/spring-cloud/spring-cloud-netflix/milestone/22?closed=1) - 
+[All closed issues are here](https://github.com/spring-cloud/spring-cloud-netflix/milestone/22?closed=1)
+
+## Spring Cloud Consul
+
+Updated to version `1.1.0.M1`
+
+Notable changes:
+
+- Documentation updates
+- Consul Bus rewritten as a Stream Binder
+
+[All closed issues are here](https://github.com/spring-cloud/spring-cloud-consul/milestone/9?closed=1)
+
+## Spring Cloud CLI
+
+Updated to version `1.2.0.M1`
+
+Notable changes:
+
+- Launcher fixes
+- Options overriding
+
+[All closed issues are here](https://github.com/spring-cloud/spring-cloud-cli/milestone/9?closed=1)

@@ -43,7 +43,7 @@ Updated to version `1.2.0.M1`
 
 Notable changes:
 
-- Feign upgrade 
+- Feign upgrade (moves to community maintained openfeign)
 - Zuul fixes
 
 [All closed issues are here](https://github.com/spring-cloud/spring-cloud-netflix/milestone/22?closed=1)

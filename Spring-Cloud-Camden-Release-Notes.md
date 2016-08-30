@@ -43,6 +43,7 @@ Updated to version `1.2.0.M1`
 
 Notable changes:
 
+- Customize Ribbon component classes using properties
 - Feign upgrade (moves to community maintained openfeign)
 - Zuul fixes
 

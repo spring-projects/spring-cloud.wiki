@@ -36,6 +36,7 @@ You can check out the detailed [release notes here](https://github.com/spring-cl
 
 Notable changes:
 
+- Vault based repository
 - Documentation updates
 - Placeholder resolution fixes
 

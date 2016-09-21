@@ -71,4 +71,4 @@ The Bus, Hystrix and Turbine support that used to be implemented on top of Sprin
 
 |===
 
-NOTE: There is still a `spring-cloud-netflix-hystrix-amqp` in the Brixton release, but it was (mistakenly) omitted from the BOM, so you will need to provide a version explicitly if you are upgrading and don't want to change the artifacts.
+NOTE: There is still a `spring-cloud-netflix-hystrix-amqp` in the Brixton release, but it might be removed in future versions, so please use `spring-cloud-netflix-hystrix-stream` and the binder of your choice instead.

@@ -22,6 +22,12 @@ It has the following changes from existing applications
 - 2016/09/14 - Updated to version `Brooklyn.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-stream/milestone/12?closed=1)
 - 2016/08/29 - Updated to version `Brooklyn.M1`
 
+At a high level, `Brooklyn.RELEASE` introduces the following new features:
+
+* Support for Apache Kafka 0.9 and 0.10 (Apache Kafka 0.8.x users must use 1.0)
+* Schema Registry support
+* Reactive API support
+
 You can check out the detailed [release notes here](https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes)
 
 ## Spring Cloud Bus

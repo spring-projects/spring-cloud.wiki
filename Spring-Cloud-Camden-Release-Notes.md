@@ -2,7 +2,7 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 
 # Known Issues
 
-## Spring Cloud Netflix
+## Spring Cloud Netflix Known Issues
 
 Zuul now uses uses Apache Http Client as the default rather than the Ribbon Rest Client. There is a issue where the client object is created for every request and may have a performance impact. The following is a workaround for the Apache Client:
 ```

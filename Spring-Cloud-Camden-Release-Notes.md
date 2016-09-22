@@ -83,4 +83,4 @@ Notable changes:
 
 ## Spring Cloud Netflix Known Issues
 
-Zuul now uses uses Apache Http Client as the default rather than the Ribbon Rest Client. There is a issue where the client object is created for every request and may have a performance impact. See [here](https://github.com/spring-cloud/spring-cloud-netflix/issues/1149#issuecomment-249030494) for a workaround.
+Zuul now uses uses Apache Http Client as the default rather than the Ribbon Rest Client. There is a issue where the client object is created for every request and may have a performance impact. See [here](https://github.com/spring-cloud/spring-cloud-netflix/issues/1150#issuecomment-249037180) for a workaround.

@@ -77,25 +77,4 @@ Notable changes:
 
 ## Spring Cloud Netflix Known Issues
 
-Zuul now uses uses Apache Http Client as the default rather than the Ribbon Rest Client. There is a issue where the client object is created for every request and may have a performance impact. The following is a workaround for the Apache Client:
-```
-// other annotations like @EnableZuulProxy
-@SpringBootApplication
-@RibbonClients(defaultConfiguration = {RibbonClientConfiguration.class, DefaultConfig.class})
-public class DemoapachehttpclientcreateApplication {
-	public static void main(String[] args) {
-		SpringApplication.run(DemoapachehttpclientcreateApplication.class, args);
-	}
-}
-class DefaultConfig {
-	@Bean
-	public RibbonLoadBalancingHttpClient ribbonLoadBalancingHttpClient(IClientConfig config, RetryHandler retryHandler) {
-		RibbonLoadBalancingHttpClient client = new RibbonLoadBalancingHttpClient();
-		client.initWithNiwsConfig(config);
-		client.setRetryHandler(retryHandler);
-		return client;
-	}
-}
-```
-
-For `OkHttp` replace `RibbonLoadBalancingHttpClient` with `OkHttpLoadBalancingClient`.
+Zuul now uses uses Apache Http Client as the default rather than the Ribbon Rest Client. There is a issue where the client object is created for every request and may have a performance impact. See [here](https://github.com/spring-cloud/spring-cloud-netflix/issues/1149#issuecomment-249030494) for a workaround.

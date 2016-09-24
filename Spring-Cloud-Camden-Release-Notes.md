@@ -6,6 +6,7 @@ It adds the following new projects:
 
 ## Spring Cloud Contract
 
+- 2016/09/23 - Updated to version `1.0.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/5?closed=1)
 - 2016/09/14 - Updated to version `1.0.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/3?closed=1)
 - 2016/08/29 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/2?closed=1))
 

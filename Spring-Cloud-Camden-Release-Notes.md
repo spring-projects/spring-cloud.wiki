@@ -20,36 +20,33 @@ It has the following changes from existing applications
 
 ## Spring Cloud Stream
 
+- 2016/09/21 - Updated to version `Brooklyn.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-stream/milestone/16?closed=1)
 - 2016/09/14 - Updated to version `Brooklyn.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-stream/milestone/12?closed=1)
 - 2016/08/29 - Updated to version `Brooklyn.M1`
-
-At a high level, `Brooklyn.RELEASE` introduces the following new features:
-
-* Support for Apache Kafka 0.9 and 0.10 (Apache Kafka 0.8.x users must use 1.0)
-* Schema Registry support
-* Reactive API support
 
 You can check out the detailed [release notes here](https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes)
 
 ## Spring Cloud Bus
 
+- 2016/09/22 - Updated to version `1.2.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-bus/milestone/17?closed=1)
 - 2016/09/14 - Updated to version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-bus/milestone/16?closed=1)
 - 2016/08/29 - Updated to version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-bus/milestone/14?closed=1).
 
 ## Spring Cloud Config
 
+- 2016/09/22 - Updated to version `1.2.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/24?closed=1)
 - 2016/09/14 - Updated to version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/23?closed=1)
  2016/08/29 - Updated to version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/20?closed=1).
 
 Notable changes:
 
-- Vault based repository
 - Documentation updates
 - Placeholder resolution fixes
 
 
 ## Spring Cloud Netflix
 
+- 2016/09/22 - Updated to version `1.2.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/28?closed=1)
 - 2016/09/14 - Updated to version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/27?closed=1)
 - 2016/08/29 - Updated to version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/22?closed=1)
 
@@ -62,6 +59,7 @@ Notable changes:
 
 ## Spring Cloud Consul
 
+- 2016/09/22 - Updated to version `1.1.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/11?closed=1)
 - 2016/09/14 - Updated to version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/10?closed=1)
 - 2016/08/29 - Updated to version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/9?closed=1)
 
@@ -73,15 +71,9 @@ Notable changes:
 
 ## Spring Cloud CLI
 
-- Not released yet - Updated to version `1.2.0.RC1`
+- 2016/09/26 - Updated to version `1.2.0.RC1`
 [(issues)](https://github.com/spring-cloud/spring-cloud-cli/milestone/9?closed=1)
 
 Notable changes:
 
 - Created launcher (via `spring cloud` cli command)
-
-# Known Issues
-
-## Spring Cloud Netflix Known Issues
-
-Zuul now uses uses Apache Http Client as the default rather than the Ribbon Rest Client. There is a issue where the client object is created for every request and may have a performance impact. See [here](https://github.com/spring-cloud/spring-cloud-netflix/issues/1150#issuecomment-249037180) for a workaround.

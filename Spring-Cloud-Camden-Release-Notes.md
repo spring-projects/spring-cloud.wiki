@@ -68,7 +68,6 @@ Notable changes:
 - Documentation updates
 - Consul Bus rewritten as a Stream Binder
 
-
 ## Spring Cloud CLI
 
 - 2016/09/26 - Updated to version `1.2.0.RC1`
@@ -77,3 +76,18 @@ Notable changes:
 Notable changes:
 
 - Created launcher (via `spring cloud` cli command)
+
+
+== Camden.SR1
+
+- 2016/09/21 - AWS version `1.1.3.RELEASE`
+- 2016/09/21 - Bus version `1.2.1.RELEASE`
+- 2016/10/17 - Commons version `1.1.4.RELEASE` https://github.com/spring-cloud/spring-cloud-commons/milestone/19?closed=1[(issues)]
+- 2016/10/17 - Contract version `1.0.1.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/6?closed=1)
+- 2016/10/17 - Config version `1.2.1.RELEASE` https://github.com/spring-cloud/spring-cloud-config/milestone/25?closed=1[(issues)]
+- 2016/10/17 - Netflix version `1.2.1.RELEASE` https://github.com/spring-cloud/spring-cloud-netflix/milestone/29?closed=1[(issues)]
+- 2016/09/06 - Security version `1.1.3.RELEASE` https://github.com/spring-cloud/spring-cloud-security/milestone/13?closed=1[(issues)]
+- 2016/10/17 - Sleuth version `1.0.10.RELEASE` https://github.com/spring-cloud/spring-cloud-sleuth/milestone/16?closed=1[(issues)]
+- 2016/09/21 - Stream version `Brooklyn.RELEASE` https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes[(issues)]
+- 2016/09/08 - Task version `1.0.3.RELEASE`
+- 2016/09/21 - Zookeeper version `1.0.3.RELEASE` https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/7?closed=1[(issues)]

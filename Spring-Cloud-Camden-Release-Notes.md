@@ -12,7 +12,7 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 - 2016/10/17 - Sleuth version `1.0.10.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/16?closed=1)
 - 2016/09/21 - Stream version `Brooklyn.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-stream-starters/wiki/Brooklyn-Release-Notes)
 - 2016/09/08 - Task version `1.0.3.RELEASE`
-- 2016/09/21 - Zookeeper version `1.0.3.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/7?closed=1)
+- 2016/09/21 - Zookeeper version `1.0.3.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)
 
 # Camden.RELEASE
 

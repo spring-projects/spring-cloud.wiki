@@ -1,5 +1,12 @@
 Spring Cloud Camden builds on Spring Boot 1.4.x.
 
+# Camden.SR2
+* 2016/11/01 - Spring Cloud Netflix `1.2.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/32?closed=1)
+* 2016/10/18 - Spring Cloud Consul `1.1.1.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/12?closed=1) 
+* 2016/11/01 - Spring Cloud CLI `1.2.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-cli/milestone/12?closed=1)
+* 2016/10/31 - Spring Cloud Streams `Brooklyn.SR1` [(issues)](https://github.com/spring-cloud/spring-cloud-stream-binder-rabbit/milestone/5?closed=1)
+
+
 # Camden.SR1
 
 - 2016/09/21 - AWS version `1.1.3.RELEASE`

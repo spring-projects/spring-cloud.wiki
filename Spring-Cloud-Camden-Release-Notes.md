@@ -1,5 +1,8 @@
 Spring Cloud Camden builds on Spring Boot 1.4.x.
 
+# Camden.SR3
+* 2016/11/24 - Spring Cloud Sleuth `1.1.0.RELEASE`. The [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/17?closed=1) are taken from `1.0.11.RELEASE` since `1.1.x` should differ from `1.0.x` only by dependencies. The features should be the same.
+
 # Camden.SR2
 * 2016/11/01 - Spring Cloud Netflix `1.2.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/32?closed=1)
 * 2016/10/18 - Spring Cloud Consul `1.1.1.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/12?closed=1) 

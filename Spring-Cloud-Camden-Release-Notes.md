@@ -87,6 +87,7 @@ Notable changes:
 - Feign upgrade (moves to community maintained openfeign)
 - Zuul fixes
 
+Note: There was an XXE vulnerability in xstream (which is used by Eureka), so please upgrade to the Camden release train to pull in the latest version of that library which fixed the issue (https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-3674).
 
 ### Spring Cloud Consul
 

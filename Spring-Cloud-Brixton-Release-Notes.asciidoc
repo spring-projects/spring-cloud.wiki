@@ -91,3 +91,5 @@ NOTE: There is still a `spring-cloud-netflix-hystrix-amqp` in the Brixton releas
 - 2016/11/23 - Netflix version `1.1.7.RELEASE` https://github.com/spring-cloud/spring-cloud-netflix/milestone/30?closed=1[(issues)]
 - 2016/11/24 - Sleuth version `1.0.11.RELEASE` https://github.com/spring-cloud/spring-cloud-sleuth/milestone/17?closed=1[(issues)]
 - 2016/11/23 - Config version `1.1.3.RELEASE` https://github.com/spring-cloud/spring-cloud-config/milestone/21?closed=1[(issues)]
+
+Note: There was an XXE vulnerability in xstream (which is used by Eureka), so please upgrade to Brixton.SR7 to pull in the latest version of that library which fixed the issue (https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-3674).

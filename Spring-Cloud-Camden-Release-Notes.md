@@ -1,5 +1,8 @@
 Spring Cloud Camden builds on Spring Boot 1.4.x.
 
+# Camden.SR4
+* 2016/11/23 - Spring Cloud Commons `1.1.7.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/21?closed=1)
+
 # Camden.SR3
 * 2016/11/23 - Spring Cloud Commons `1.1.6.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/20?closed=1)
 * 2016/11/23 - Spring Cloud Config `1.2.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/26?closed=1)

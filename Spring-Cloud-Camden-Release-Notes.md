@@ -11,7 +11,7 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 * 2017/01/12 - Spring Cloud Contract `1.0.3.RELEASE`. The [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/8?closed=1). Major changes:
   * Added `stubMatchers` and `testMatchers` to the DSL [#185](https://github.com/spring-cloud/spring-cloud-contract/issues/185)
   * Fixed the Explicit mode (thanks to this you can work with context paths properly) [#179](https://github.com/spring-cloud/spring-cloud-contract/issues/179) [#117](https://github.com/spring-cloud/spring-cloud-contract/issues/117)
-  * Added environment property for every dependency [#158](https://github.com/spring-cloud/spring-cloud-contract/pull/158)
+  * Added environment property for every dependency [#147](https://github.com/spring-cloud/spring-cloud-contract/issues/147)
 
 # Camden.SR3
 * 2016/11/23 - Spring Cloud Commons `1.1.6.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/20?closed=1)

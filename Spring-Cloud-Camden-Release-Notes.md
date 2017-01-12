@@ -3,7 +3,7 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 # Camden.SR4
 * 2017/01/09 - Spring Cloud Commons `1.1.7.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/21?closed=1)
 * 2017/01/11 - Spring Cloud Netflix `1.2.4.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/35?closed=1)
-* 2017/01/12 - Spring Cloud Sleuth `1.1.0.RELEASE`. The [(1.0.x issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/19?closed=1) and (1.1.x issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/20?closed=1). All features merged to 1.0.x are also present in 1.1.x. Major changes:
+* 2017/01/12 - Spring Cloud Sleuth `1.1.0.RELEASE`. The [(1.0.x issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/19?closed=1) and [(1.1.x issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/20?closed=1). All features merged to 1.0.x are also present in 1.1.x. Major changes:
   * Continues spans instead of creating new ones (this change was required to happen due to issues with async communication and view controller based one)
   * Added `spring.instance_id` tag to know which server exactly the span originates from
   * Support for non-web apps got fixed

@@ -16,63 +16,56 @@ It has the following changes from existing applications
 
 ## Spring Cloud AWS
 
--  - `` [(issues)]()
+- 2017/01/ - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-aws/milestone/13?closed=1)
 
 ## Spring Cloud Build
 
--  - `` [(issues)]()
+- 2017/01/09 - Released version `1.3.1.M1`
 
 ## Spring Cloud Bus
 
--  - `` [(issues)]()
+- 2017/01/26 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
 
 ## Spring Cloud Cloudfoundry
 
--  - `` [(issues)]()
+- 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/6?closed=1)
 
 ## Spring Cloud Commons
 
--  - `` [(issues)]()
+- 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/17?closed=1)
 
 ## Spring Cloud Config
 
--  - `` [(issues)]()
+- 2017/01/27 - Released version `1.3.0.M2` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/28?closed=1)
 
 ## Spring Cloud Consul
 
--  - `` [(issues)]()
+- 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/15?closed=1)
 
 ## Spring Cloud Contract
 
--  - `` [(issues)]()
+- 2017/01/30 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/4?closed=1)
 
 ## Spring Cloud Netflix
 
--  - `` [(issues)]()
+- 2017/01/27 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
 
 ## Spring Cloud Security
 
--  - `` [(issues)]()
+- 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-security/milestone/14?closed=1)
 
 ## Spring Cloud Sleuth
 
--  - `` [(issues)]()
+- 2017/01/30 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/18)
 
 ## Spring Cloud Stream
 
--  - `` [(issues)]()
+- 2017/01/11 - Released version `Chelsea.M1` [(blog)](https://spring.io/blog/2017/01/20/spring-cloud-stream-brooklyn-sr2-and-chelsea-m1-released)
 
 ## Spring Cloud Task
 
--  - `` [(issues)]()
-
-## Spring Cloud Vault
-
--  - `` [(issues)]()
+- 2017/01/10 - Released version `1.1.2.RELEASE` [(blog)](https://spring.io/blog/2016/11/22/spring-cloud-task-1-1-0-release-is-now-available)
 
 ## Spring Cloud Zookeeper
 
--  - `` [(issues)]()
-
-
-
+- 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)

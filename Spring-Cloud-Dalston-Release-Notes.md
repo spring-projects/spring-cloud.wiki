@@ -16,7 +16,7 @@ It has the following changes from existing applications
 
 ## Spring Cloud AWS
 
-- 2017/01/ - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-aws/milestone/13?closed=1)
+- 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-aws/milestone/13?closed=1)
 
 ## Spring Cloud Build
 

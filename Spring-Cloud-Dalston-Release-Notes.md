@@ -6,9 +6,9 @@ It adds the following new projects:
 
 ## Spring Cloud Vault
 
--  - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/2?closed=1))
+- 2017/01/27 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/2?closed=1))
 
-TODO:
+Spring Cloud Vault Config provides client-side support for externalized secret management in a distributed system via [Hashicorp Vault](https://www.vaultproject.io/).
 
 # Existing projects
 

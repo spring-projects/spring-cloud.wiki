@@ -2,7 +2,7 @@ Spring Cloud Dalston builds on Spring Boot 1.5.x.
 
 # New projects
 
-It adds the following new projects:
+The following are new projects:
 
 ## Spring Cloud Vault
 
@@ -69,3 +69,6 @@ It has the following changes from existing applications
 ## Spring Cloud Zookeeper
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)
+
+
+

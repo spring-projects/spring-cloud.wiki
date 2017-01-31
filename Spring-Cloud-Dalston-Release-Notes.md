@@ -1,24 +1,26 @@
 Spring Cloud Dalston builds on Spring Boot 1.5.x.
 
-# New projects
+# Camden.RELEASE
+
+## New projects
 
 The following are new projects:
 
-## Spring Cloud Vault Config
+### Spring Cloud Vault Config
 
 - 2017/01/27 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/2?closed=1))
 
 Spring Cloud Vault Config provides client-side support for externalized secret management in a distributed system via [Hashicorp Vault](https://www.vaultproject.io/).
 
-# Existing projects
+## Existing projects
 
 It has the following changes from existing applications
 
-## Spring Cloud AWS
+### Spring Cloud AWS
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-aws/milestone/13?closed=1)
 
-## Spring Cloud Build
+### Spring Cloud Build
 
 - 2017/01/09 - Released version `1.3.1.M1`
 
@@ -26,15 +28,15 @@ Notable changes:
 
 - Spring Boot 1.5.x is the minimum required version
 
-## Spring Cloud Bus
+### Spring Cloud Bus
 
 - 2017/01/26 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
 
-## Spring Cloud Cloudfoundry
+### Spring Cloud Cloudfoundry
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/6?closed=1)
 
-## Spring Cloud Commons
+### Spring Cloud Commons
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/17?closed=1)
 
@@ -44,7 +46,7 @@ Notable changes:
 - `ServiceRegistry` API
 - `@LoadBalanced` `AsyncRestTemplate` support
 
-## Spring Cloud Config
+### Spring Cloud Config
 
 - 2017/01/27 - Released version `1.3.0.M2` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/28?closed=1)
 
@@ -54,7 +56,7 @@ Notable changes:
 - Multiple backends at once (Composite)
 - AWS Codecommit git authentication
 
-## Spring Cloud Consul
+### Spring Cloud Consul
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/15?closed=1)
 
@@ -62,7 +64,7 @@ Notable changes:
 
 - Deregister zombie services
 
-## Spring Cloud Contract
+### Spring Cloud Contract
 
 - 2017/01/30 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/4?closed=1)
 
@@ -71,7 +73,7 @@ Notable changes:
 - Support Pact contracts
 - Pluggability enhancements
 
-## Spring Cloud Netflix
+### Spring Cloud Netflix
 
 - 2017/01/27 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
 
@@ -79,11 +81,11 @@ Notable changes:
 
 - `ServiceRegistry` implementation
 
-## Spring Cloud Security
+### Spring Cloud Security
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-security/milestone/14?closed=1)
 
-## Spring Cloud Sleuth
+### Spring Cloud Sleuth
 
 - 2017/01/30 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/18)
 
@@ -91,15 +93,15 @@ Notable changes:
 
 - Baggage API
 
-## Spring Cloud Stream
+### Spring Cloud Stream
 
 - 2017/01/11 - Released version `Chelsea.M1` [(blog)](https://spring.io/blog/2017/01/20/spring-cloud-stream-brooklyn-sr2-and-chelsea-m1-released)
 
-## Spring Cloud Task
+### Spring Cloud Task
 
 - 2017/01/10 - Released version `1.1.2.RELEASE` [(blog)](https://spring.io/blog/2016/11/22/spring-cloud-task-1-1-0-release-is-now-available)
 
-## Spring Cloud Zookeeper
+### Spring Cloud Zookeeper
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)
 

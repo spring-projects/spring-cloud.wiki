@@ -1,6 +1,6 @@
 Spring Cloud Dalston builds on Spring Boot 1.5.x.
 
-# Camden.RELEASE
+# Dalston.RELEASE
 
 ## New projects
 

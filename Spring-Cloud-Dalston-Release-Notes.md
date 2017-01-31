@@ -4,7 +4,7 @@ Spring Cloud Dalston builds on Spring Boot 1.5.x.
 
 The following are new projects:
 
-## Spring Cloud Vault
+## Spring Cloud Vault Config
 
 - 2017/01/27 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/2?closed=1))
 
@@ -22,6 +22,10 @@ It has the following changes from existing applications
 
 - 2017/01/09 - Released version `1.3.1.M1`
 
+Notable changes:
+
+- Spring Boot 1.5.x is the minimum required version
+
 ## Spring Cloud Bus
 
 - 2017/01/26 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
@@ -34,21 +38,46 @@ It has the following changes from existing applications
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/17?closed=1)
 
+Notable changes:
+
+- `@EnableDiscoveryClient(autoRegister=false)`
+- `ServiceRegistry` API
+- `@LoadBalanced` `AsyncRestTemplate` support
+
 ## Spring Cloud Config
 
 - 2017/01/27 - Released version `1.3.0.M2` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/28?closed=1)
+
+Notable changes:
+
+- Hashicorp Vault backend
+- Multiple backends at once (Composite)
+- AWS Codecommit git authentication
 
 ## Spring Cloud Consul
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/15?closed=1)
 
+Notable changes:
+
+- Deregister zombie services
+
 ## Spring Cloud Contract
 
 - 2017/01/30 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/4?closed=1)
 
+Notable changes:
+
+- Support Pact contracts
+- Pluggability enhancements
+
 ## Spring Cloud Netflix
 
 - 2017/01/27 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
+
+Notable changes:
+
+- `ServiceRegistry` implementation
 
 ## Spring Cloud Security
 
@@ -57,6 +86,10 @@ It has the following changes from existing applications
 ## Spring Cloud Sleuth
 
 - 2017/01/30 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/18)
+
+Notable changes:
+
+- Baggage API
 
 ## Spring Cloud Stream
 
@@ -70,5 +103,7 @@ It has the following changes from existing applications
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)
 
+Notable changes:
 
+- `ServiceRegistry` implementation
 

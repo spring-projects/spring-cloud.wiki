@@ -1,5 +1,13 @@
 Spring Cloud Camden builds on Spring Boot 1.4.x.
 
+# Camden.SR5
+Adds Boot 1.5 compatibility and breaks Boot 1.3 compatibility
+
+* 2017/02/03 - Spring Cloud Build `1.2.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-build/milestone/12?closed=1)
+* Spring Cloud Stream `Brooklyn.SR2`[(blog post)](https://spring.io/blog/2017/01/20/spring-cloud-stream-brooklyn-sr2-and-chelsea-m1-released)
+* Spring Cloud Netflix `1.2.5.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/36?closed=1)
+* Spring Cloud Sleuth `1.1.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/21?closed=1) 
+
 # Camden.SR4
 * 2017/01/09 - Spring Cloud Commons `1.1.7.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/21?closed=1)
 * 2017/01/11 - Spring Cloud Netflix `1.2.4.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/35?closed=1)

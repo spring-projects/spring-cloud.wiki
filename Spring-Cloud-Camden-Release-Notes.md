@@ -3,6 +3,8 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 # Camden.SR5
 Adds Boot 1.5 compatibility and breaks Boot 1.3 compatibility
 
+See [this gist](https://gist.github.com/spencergibb/80a134b4738c78ca64e4d0c77214fcb6) for a workaround for "MIME type may not contain reserved characters" errors using Zuul URL mappings with mime-types with character encoding.
+
 * 2017/02/03 - Spring Cloud Build `1.2.2.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-build/milestone/12?closed=1)
 * Spring Cloud Stream `Brooklyn.SR2`[(blog post)](https://spring.io/blog/2017/01/20/spring-cloud-stream-brooklyn-sr2-and-chelsea-m1-released)
 * Spring Cloud Netflix `1.2.5.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/36?closed=1)

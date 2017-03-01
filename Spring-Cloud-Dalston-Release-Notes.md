@@ -80,6 +80,7 @@ Notable changes:
 Notable changes:
 
 - `ServiceRegistry` implementation
+- Feign clients no longer wrap methods in Hystrix commands by default ([#1277](https://github.com/spring-cloud/spring-cloud-netflix/issues/1277)).  You must have Hystrix on the classpath and also set `feign.hystrix.enabled=true` to have Feign automatically wrap methods in Hystrix commands.
 
 ### Spring Cloud Security
 

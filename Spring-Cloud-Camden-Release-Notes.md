@@ -3,6 +3,7 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 # Camden.SR6
 
 * Spring Cloud Config `1.2.3.RELEASE`
+* Spring Cloud Netflix `1.2.6.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/38?closed=1)
 
 # Camden.SR5
 Adds Boot 1.5 compatibility and breaks Boot 1.3 compatibility

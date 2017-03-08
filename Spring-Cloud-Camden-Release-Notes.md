@@ -1,5 +1,9 @@
 Spring Cloud Camden builds on Spring Boot 1.4.x.
 
+# Camden.SR6
+
+* Spring Cloud Config `1.2.3.RELEASE`
+
 # Camden.SR5
 Adds Boot 1.5 compatibility and breaks Boot 1.3 compatibility
 

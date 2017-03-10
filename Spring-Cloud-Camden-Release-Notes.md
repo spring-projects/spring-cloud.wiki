@@ -4,7 +4,7 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 
 * Spring Cloud Commons `1.1.8.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/21?closed=1)
 * Spring Cloud Stream `Brooklyn.SR3` [(issues)](https://github.com/spring-cloud/spring-cloud-stream-starters/milestone/7)
-* Spring Cloud Bus '1.2.2' [(issues)](https://github.com/spring-cloud/spring-cloud-bus/milestone/19?closed=1)
+* Spring Cloud Bus `1.2.2` [(issues)](https://github.com/spring-cloud/spring-cloud-bus/milestone/19?closed=1)
 * Spring Cloud Config `1.2.3.RELEASE` [(issue)](https://github.com/spring-cloud/spring-cloud-config/issues/638)
 * Spring Cloud Netflix `1.2.6.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/38?closed=1)
 * Spring Cloud Consul `1.1.3.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/14?closed=1)

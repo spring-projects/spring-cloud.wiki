@@ -77,6 +77,7 @@ Notable changes:
 ### Spring Cloud Netflix
 
 - 2017/01/27 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
+- 2017/03/16 - Released version `1.3.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/37closed=1)
 
 Notable changes:
 

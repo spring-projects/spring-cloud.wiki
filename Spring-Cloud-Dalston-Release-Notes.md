@@ -68,6 +68,7 @@ Notable changes:
 ### Spring Cloud Contract
 
 - 2017/01/30 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/4?closed=1)
+- 2017/03/17 - Released version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/10?closed=1)
 
 Notable changes:
 
@@ -90,11 +91,13 @@ Notable changes:
 
 ### Spring Cloud Sleuth
 
-- 2017/01/30 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/18)
+- 2017/01/30 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/18?closed=1)
+- 2017/03/17 - Released version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/23?closed=1)
 
 Notable changes:
 
 - Baggage API
+- Annotation based span creation / continuation
 
 ### Spring Cloud Stream
 

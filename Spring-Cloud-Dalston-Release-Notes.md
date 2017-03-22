@@ -102,6 +102,7 @@ Notable changes:
 ### Spring Cloud Stream
 
 - 2017/01/11 - Released version `Chelsea.M1` [(blog)](https://spring.io/blog/2017/01/20/spring-cloud-stream-brooklyn-sr2-and-chelsea-m1-released)
+- 2017/01/11 - Released version `Chelsea.RC1` [(blog)](https://spring.io/blog/2017/03/16/spring-cloud-stream-chelsea-rc1-released) [(release notes)](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vChelsea.RC1)
 
 ### Spring Cloud Task
 
@@ -114,4 +115,3 @@ Notable changes:
 Notable changes:
 
 - `ServiceRegistry` implementation
-

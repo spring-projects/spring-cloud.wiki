@@ -9,6 +9,7 @@ The following are new projects:
 ### Spring Cloud Vault Config
 
 - 2017/01/27 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/2?closed=1))
+- 2017/03/16 - Released version `1.0.0.RC1` ([RC1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/r?closed=1)
 
 Spring Cloud Vault Config provides client-side support for externalized secret management in a distributed system via [Hashicorp Vault](https://www.vaultproject.io/).
 
@@ -19,10 +20,12 @@ It has the following changes from existing applications
 ### Spring Cloud AWS
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-aws/milestone/13?closed=1)
+- 2017/03/16 - Released version `1.2.0.RC1`
 
 ### Spring Cloud Build
 
 - 2017/01/09 - Released version `1.3.1.M1`
+- 2017/03/06 - Released version `1.3.1.RELEASE`
 
 Notable changes:
 
@@ -39,6 +42,7 @@ Notable changes:
 ### Spring Cloud Commons
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/17?closed=1)
+- 2017/03/15 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/23?closed=1)
 
 Notable changes:
 
@@ -60,10 +64,13 @@ Notable changes:
 ### Spring Cloud Consul
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/15?closed=1)
+- 2017/03/16 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/16?closed=1)
 
 Notable changes:
 
+- Implements new `ServiceRegistry` API
 - Deregister zombie services
+- Supports ACL for Service Discovery
 
 ### Spring Cloud Contract
 
@@ -88,6 +95,7 @@ Notable changes:
 ### Spring Cloud Security
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-security/milestone/14?closed=1)
+- 2017/03/17 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-security/milestone/15?closed=1)
 
 ### Spring Cloud Sleuth
 
@@ -111,7 +119,9 @@ Notable changes:
 ### Spring Cloud Zookeeper
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)
+- 2017/03/16 - Released version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/10?closed=1)
 
 Notable changes:
 
 - `ServiceRegistry` implementation
+- Mark instances `OUT_OF_SERVICE`

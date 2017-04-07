@@ -54,6 +54,7 @@ Notable changes:
 
 - 2017/01/27 - Released version `1.3.0.M2` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/28?closed=1)
 - 2017/03/16 - Released version `1.3.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/29?closed=1)
+- 2017/04/07 - Released version `1.3.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-config/milestone/32?closed=1)
 
 Notable changes:
 

@@ -8,8 +8,9 @@ The following are new projects:
 
 ### Spring Cloud Vault Config
 
-- 2017/01/27 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/2?closed=1))
-- 2017/03/16 - Released version `1.0.0.RC1` ([RC1 issues](https://github.com/spring-cloud/spring-cloud-vault-config/milestone/r?closed=1))
+- 2017/01/27 - Released version `1.0.0.M2` ([M1 issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/1?closed=1), [M2 issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/2?closed=1))
+- 2017/03/16 - Released version `1.0.0.RC1` ([RC1 issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/4?closed=1))
+- 2017/04/10 - Released version `1.0.0.RELEASE` ([RELEASE issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/3?closed=1))
 
 Spring Cloud Vault Config provides client-side support for externalized secret management in a distributed system via [Hashicorp Vault](https://www.vaultproject.io/).
 
@@ -21,6 +22,7 @@ It has the following changes from existing applications
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-aws/milestone/13?closed=1)
 - 2017/03/16 - Released version `1.2.0.RC1`
+- 2017/04/06 - Released version `1.2.0.RELEASE`
 
 ### Spring Cloud Build
 
@@ -33,22 +35,26 @@ Notable changes:
 
 ### Spring Cloud Bus
 
-- 2017/01/26 - Released version `1.3.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/31?closed=1)
+- 2017/01/26 - Released version `1.3.0.M1`
+- 2017/04/05 - Released version `1.3.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-bus/milestone/20?closed=1)
 
 ### Spring Cloud Cloudfoundry
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/6?closed=1)
+- 2017/04/10 - Released version `1.1.0.RELEASE`
 
 ### Spring Cloud Commons
 
 - 2017/01/26 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/17?closed=1)
 - 2017/03/15 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/23?closed=1)
+- 2017/04/05 - Released version `1.2.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-commons/milestone/25?closed=1)
 
 Notable changes:
 
 - `@EnableDiscoveryClient(autoRegister=false)`
 - `ServiceRegistry` API
 - `@LoadBalanced` `AsyncRestTemplate` support
+- Configuration driven `DiscoveryClient`
 
 ### Spring Cloud Config
 
@@ -66,6 +72,7 @@ Notable changes:
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/15?closed=1)
 - 2017/03/16 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/16?closed=1)
+- 2017/04/10 - Released version `1.2.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-consul/milestone/17?closed=1)
 
 Notable changes:
 
@@ -77,6 +84,7 @@ Notable changes:
 
 - 2017/01/30 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/4?closed=1)
 - 2017/03/17 - Released version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/10?closed=1)
+- 2017/04/11 - Released version `1.1.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/12?closed=1)
 
 Notable changes:
 
@@ -98,11 +106,13 @@ Notable changes:
 
 - 2017/01/27 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-security/milestone/14?closed=1)
 - 2017/03/17 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-security/milestone/15?closed=1)
+- 2017/04/10 - Released version `1.2.0.RELEASE`
 
 ### Spring Cloud Sleuth
 
 - 2017/01/30 - Released version `1.2.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/18?closed=1)
-- 2017/03/17 - Released version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/23?closed=1)
+- 2017/03/17 - Released version `1.2.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/23?closed=1)
+- 2017/04/11 - Released version `1.2.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/25?closed=1)
 
 Notable changes:
 
@@ -113,6 +123,8 @@ Notable changes:
 
 - 2017/01/11 - Released version `Chelsea.M1` [(blog)](https://spring.io/blog/2017/01/20/spring-cloud-stream-brooklyn-sr2-and-chelsea-m1-released)
 - 2017/03/13 - Released version `Chelsea.RC1` [(blog)](https://spring.io/blog/2017/03/16/spring-cloud-stream-chelsea-rc1-released) [(release notes)](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vChelsea.RC1)
+- 2017/04/04 - Released version `Chelsea.RELEASE` [(release notes)](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vChelsea.RELEASE)
+- 2017/03/13 - Released version `Chelsea.SR1` [(release notes)](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vChelsea.SR1)
 
 ### Spring Cloud Task
 
@@ -122,6 +134,7 @@ Notable changes:
 
 - 2017/01/27 - Released version `1.1.0.M1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/9?closed=1)
 - 2017/03/16 - Released version `1.1.0.RC1` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/10?closed=1)
+- 2017/04/10 - Released version `1.1.0.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/11?closed=1)
 
 Notable changes:
 

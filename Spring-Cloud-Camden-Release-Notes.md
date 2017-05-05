@@ -6,6 +6,8 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 * Spring Cloud Netflix `1.2.7.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/39?closed=1)
 * Spring Cloud Sleuth `1.1.4.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/24?closed=1) Contains bug fixes, added an option to adjust spans before reporting them, fixed async support
 * Spring Cloud Contract `1.0.5.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/11?closed=1). Contains bug fixes, documentation update, consumer stub co-dependency feature
+* Spring Cloud Security `1.1.4.RELEASE` Contains documentation fixes.
+* Spring Cloud Consul `1.1.4.RELEASE` Excludes Spring Core from Spring Retry dependency.
 
 
 

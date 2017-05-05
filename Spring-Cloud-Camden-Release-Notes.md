@@ -4,6 +4,8 @@ Spring Cloud Camden builds on Spring Boot 1.4.x.
 # Camden.SR7
 
 * Spring Cloud Netflix `1.2.7.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-netflix/milestone/39?closed=1)
+* Spring Cloud Sleuth `1.1.4.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/24?closed=1)
+* Spring Cloud Contract `1.0.5.RELEASE` [(issues)](https://github.com/spring-cloud/spring-cloud-contract/milestone/11?closed=1)
 
 
 # Camden.SR6

@@ -13,7 +13,7 @@ Spring Cloud Dalston builds on Spring Boot 1.5.x.
 - Spring Cloud Netflix   `1.3.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/41?closed=1))
 - Spring Cloud Security  `1.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-security/milestone/16?closed=1))
 - Spring Cloud Sleuth    `1.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/27))
-- Spring Cloud Stream    `Chelsea.SR2`
+- Spring Cloud Stream    `Chelsea.SR2` ([release notes](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vChelsea.SR2))
 - Spring Cloud Vault     `1.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/6?closed=1))
 - Spring Cloud Zookeeper `1.1.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/12?closed=1))
 

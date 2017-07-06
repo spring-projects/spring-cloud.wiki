@@ -22,3 +22,7 @@ See the following release notes for upgrade instructions and "new and noteworthy
 - link:Spring-Cloud-Camden-Release-Notes[Camden]
 
 - link:Spring-Cloud-Dalston-Release-Notes[Dalston]
+
+- link:Spring-Cloud-Edgware-Release-Notes[Edgware]
+
+- link:Spring-Cloud-Finchley-Release-Notes[Finchley]

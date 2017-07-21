@@ -1,6 +1,6 @@
 Spring Cloud Dalston builds on Spring Boot 1.5.x.
 
-# Dalston.SR1
+# Dalston.SR2
 
 2017-07-28
 

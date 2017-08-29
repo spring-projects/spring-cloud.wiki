@@ -5,7 +5,7 @@ Spring Cloud Edgware builds on Spring Boot 1.5.x.
 2017-08-29
 
 - Spring Cloud Commons   `1.3.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/29?closed=1))
-- Spring Cloud Stream    `Ditmars.M2` ([issues]https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vDitmars.M2))
+- Spring Cloud Stream    `Ditmars.M2` ([issues](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vDitmars.M2))
 - Spring Cloud Config    `1.4.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/36?closed=1))
 - Spring Cloud Contract  `1.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/13?closed=1))
 - Spring Cloud Netflix   `1.4.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/45?closed=1))

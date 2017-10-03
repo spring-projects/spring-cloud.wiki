@@ -1,5 +1,15 @@
 Spring Cloud Dalston builds on Spring Boot 1.5.x.
 
+# Dalston.SR4
+
+2017-10-03
+
+- Spring Cloud Commons   `1.2.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/31?closed=1))
+- Spring Cloud Netflix   `1.3.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/50?closed=1))
+- Spring Cloud Contract  `1.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/19?closed=1))
+- Spring Cloud Sleuth    `1.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/32?closed=1))
+- Spring Cloud Config `1.3.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/35?closed=1))
+
 # Dalston.SR3
 
 2017-08-21

@@ -1,4 +1,46 @@
 Spring Cloud Edgware builds on Spring Boot 1.5.x.
+# Renamed starters
+
+A number of starters did not follow normal Spring Cloud naming conventions. In Edgware, use of the deprecated starter will log a warning with the name of the new starter to use in its place. Below is a table of the deprecated starters and their replacements
+
+|  Deprecated | Edgware Starter | 
+| ------------- | ------------- | 
+| spring-cloud-starter-archaius | spring-cloud-starter-netflix-archaius | 
+| spring-cloud-starter-atlas | spring-cloud-starter-netflix-atlas | 
+| spring-cloud-starter-eureka | spring-cloud-starter-netflix-eureka-client | 
+| spring-cloud-starter-eureka-server | spring-cloud-starter-netflix-eureka-server | 
+| spring-cloud-starter-feign | spring-cloud-starter-openfeign | 
+| spring-cloud-starter-hystrix | spring-cloud-starter-netflix-hystrix | 
+| spring-cloud-starter-hystrix-dashboard | spring-cloud-starter-netflix-hystrix-dashboard | 
+| spring-cloud-starter-ribbon | spring-cloud-starter-netflix-ribbon | 
+| spring-cloud-starter-spectator | spring-cloud-starter-netflix-spectator | 
+| spring-cloud-starter-turbine | spring-cloud-starter-netflix-turbine | 
+| spring-cloud-starter-turbine-amqp  | DELETED | 
+| spring-cloud-starter-turbine-stream | spring-cloud-starter-netflix-turbine-stream | 
+| spring-cloud-starter-zuul | spring-cloud-starter-netflix-zuul | 
+
+
+# Edgware.RC1
+
+2017-10-24
+
+ - Spring Cloud Bus `1.3.2.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/22))
+ - Spring Cloud Task `1.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/19))
+ - Spring Cloud Netflix `1.4.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/48))
+ - Spring Cloud Consul `1.3.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/19))
+ - Spring Cloud Contract `1.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/20))
+ - Spring Cloud Sleuth `1.3.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/33))
+ - Spring Cloud Stream `Ditmars.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vDitmars.RELEASE))
+ - Spring Cloud Dependencies `1.3.5.RELEASE`
+ - Spring Cloud Aws `1.2.2.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/18))
+ - Spring Cloud Config `1.4.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/37))
+ - Spring Cloud Zookeeper `1.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/15))
+ - Spring Cloud Gateway `1.0.0.RC1`
+ - Spring Cloud Cloudfoundry `1.1.0.RELEASE`
+ - Spring Cloud Commons `1.3.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/32))
+ - Spring Cloud Build `1.3.5.RELEASE`
+ - Spring Cloud Security `1.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-security/milestone/16))
+ - Spring Cloud Vault `1.1.0.RC1`
 
 # Edgware.M1
 

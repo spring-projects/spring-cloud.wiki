@@ -29,7 +29,7 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
  - Spring Cloud Consul `1.3.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/19?closed=1))
  - Spring Cloud Contract `1.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/20?closed=1))
  - Spring Cloud Sleuth `1.3.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/33?closed=1))
- - Spring Cloud Stream `Ditmars.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vDitmars.M2))
+ - Spring Cloud Stream `Ditmars.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vDitmars.RELEASE))
  - Spring Cloud Dependencies `1.3.5.RELEASE`
  - Spring Cloud Aws `1.2.2.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/18?closed=1))
  - Spring Cloud Config `1.4.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/37?closed=1))

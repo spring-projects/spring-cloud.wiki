@@ -1,2 +1,23 @@
 Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x.y.
 
+# Finchley.M3
+
+2017-10-30
+
+ - Spring Cloud Dependencies `2.0.0.M4` 
+ - Spring Cloud Sleuth `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/30?closed=1))
+ - Spring Cloud Gateway `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/4?closed=1))
+ - Spring Cloud Config `2.0.0.M3` 
+ - Spring Cloud Cloudfoundry `2.0.0.M1` 
+ - Spring Cloud Build `2.0.0.M4` 
+ - Spring Cloud Consul `2.0.0.M2` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/20?closed=1))
+ - Spring Cloud Netflix `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/49?closed=1))
+ - Spring Cloud Security `2.0.0.M1` 
+ - Spring Cloud Contract `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/17?closed=1))
+ - Spring Cloud Bus `2.0.0.M2` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/23?closed=1))
+ - Spring Cloud Aws `2.0.0.M1` 
+ - Spring Cloud Stream `Elmhurst.M2` 
+ - Spring Cloud Task `2.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/18?closed=1))
+ - Spring Cloud Vault `2.0.0.M3` 
+ - Spring Cloud Zookeeper `2.0.0.M2` 
+ - Spring Cloud Commons `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/34?closed=1))

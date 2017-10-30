@@ -18,6 +18,6 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Spring Cloud Aws `2.0.0.M1` 
  - Spring Cloud Stream `Elmhurst.M2` 
  - Spring Cloud Task `2.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/18?closed=1))
- - Spring Cloud Vault `2.0.0.M3` 
+ - Spring Cloud Vault `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/11?closed=1))
  - Spring Cloud Zookeeper `2.0.0.M2` 
  - Spring Cloud Commons `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/34?closed=1))

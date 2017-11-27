@@ -19,6 +19,25 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
 | spring-cloud-starter-turbine-stream | spring-cloud-starter-netflix-turbine-stream | 
 | spring-cloud-starter-zuul | spring-cloud-starter-netflix-zuul | 
 
+# Edgware.RELEASE
+
+2017-11-27
+
+ - Spring Cloud Config `1.4.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/39?closed=1))
+ - Spring Cloud Task `1.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/19?closed=1))
+ - Spring Cloud Commons `1.3.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/36?closed=1))
+ - Spring Cloud Stream `Ditmars.RELEASE` 
+ - Spring Cloud Zookeeper `1.2.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/17?closed=1))
+ - Spring Cloud Sleuth `1.3.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/36?closed=1))
+ - Spring Cloud Gateway `1.0.0.RELEASE` 
+ - Spring Cloud Cloudfoundry `1.1.0.RELEASE` 
+ - Spring Cloud Contract `1.2.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/24?closed=1))
+ - Spring Cloud Security `1.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-security/milestone/16?closed=1))
+ - Spring Cloud Aws `1.2.2.RELEASE` 
+ - Spring Cloud Vault `1.1.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/13?closed=1))
+ - Spring Cloud Netflix `1.4.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/52?closed=1))
+ - Spring Cloud Bus `1.3.2.RELEASE` 
+ - Spring Cloud Consul `1.3.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/22?closed=1))
 
 # Edgware.RC1
 

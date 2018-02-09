@@ -20,6 +20,17 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
 | spring-cloud-starter-zuul | spring-cloud-starter-netflix-zuul | 
 
 
+# Edgware.SR2
+
+2018-02-09
+ - Spring Cloud Bus `1.3.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/26?closed=1))
+ - Spring Cloud Config `1.4.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/43?closed=1))
+ - Spring Cloud Commons `1.3.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/41?closed=1)) 
+ - Spring Cloud Sleuth `1.3.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/41?closed=1))
+ - Spring Cloud Contract `1.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/29?closed=1))
+ - Spring Cloud Netflix `1.4.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/57?closed=1))
+ - Spring Cloud Consul `1.3.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/27?closed=1))
+
 # Edgware.SR1
 
 2018-01-16

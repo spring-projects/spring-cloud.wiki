@@ -17,7 +17,7 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Spring Cloud Config `2.0.0.M6` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/42?closed=1))
  - Spring Cloud Aws `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/20?closed=1))
  - Spring Cloud Commons `2.0.0.M6` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/40?closed=1))
- - Spring Cloud Vault `2.0.0.M5` 
+ - Spring Cloud Vault `2.0.0.M5` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/15?closed=1))
 
 # Finchley.M5
 

@@ -12,7 +12,6 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Spring Cloud Netflix `2.0.0.M6` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/55?closed=1))
  - Spring Cloud Cloudfoundry `2.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/8?closed=1))
  - Spring Cloud Contract `2.0.0.M6` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/28?closed=1))
- - Spring Cloud Task `2.0.0.M2` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/20?closed=1))
  - Spring Cloud Stream `Elmhurst.M4` 
  - Spring Cloud Bus `2.0.0.M5` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/25?closed=1))
  - Spring Cloud Config `2.0.0.M6` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/42?closed=1))

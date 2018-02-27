@@ -1,5 +1,25 @@
 Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x.y.
 
+# Finchley.M7
+
+2018-02-27
+ - Based on Spring Boot `2.0.0.RC2`
+ - All of Feign code from Spring Cloud Netflix has been moved to a new project, Spring Cloud OpenFeign
+ - There is a known issue with the Hystrix Webflux endpoint when using Spring Boot 2.0.0.RC2.  You can follow this [issue](https://github.com/reactor/reactor-core/issues/1091) in Reactor for more information.
+ - Spring Cloud Zookeeper `2.0.0.M6` Uses Spring Cloud OpenFeign
+ - Spring Cloud Sleuth `2.0.0.M7` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/43?closed=1))
+ - Spring Cloud Consul `2.0.0.M6` Uses Spring Cloud OpenFeign
+ - Spring Cloud Gateway `2.0.0.M7` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/9?closed=1))
+ - Spring Cloud Netflix `2.0.0.M7` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/59?closed=1))
+ - Spring Cloud Contract `2.0.0.M7` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/31?closed=1))
+ - Spring Cloud Stream `Elmhurst.RC1` [Release Announcement](https://spring.io/blog/2018/02/23/spring-cloud-stream-elmhurst-rc1-2-0-0-rc1-release-announcement)
+ - Spring Cloud Bus `2.0.0.M6` Spring Boot 2.0.0.RC2 Compatibility Changes
+ - Spring Cloud Config `2.0.0.M7` Spring Boot 2.0.0.RC2 Compatibility Changes
+ - Spring Cloud Aws `2.0.0.M4` Spring Boot 2.0.0.RC2 Compatibility Changes
+ - Spring Cloud Commons `2.0.0.M7` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/42?closed=1))
+ - Spring Cloud Vault `2.0.0.M6` Spring Boot 2.0.0.RC2 Compatibility Changes and Spring Vault 2.0.0.RELEASE
+ - Spring Cloud OpenFeign `2.0.0.M1`
+
 # Finchley.M6
 
 2018-02-12

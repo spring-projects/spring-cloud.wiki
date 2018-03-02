@@ -7,7 +7,6 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Based on Spring Boot `2.0.0.RELEASE`
  - Spring Cloud Gateway `2.0.0.M8` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/10?closed=1))
  - Spring Cloud Bus `2.0.0.M7` 
- - Spring Cloud Sleuth `2.0.0.M8` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/44?closed=1))
  - Spring Cloud Security `2.0.0.M3` 
  - Spring Cloud Commons `2.0.0.M8` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/43?closed=1))
  - Spring Cloud Config `2.0.0.M8` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/44?closed=1))

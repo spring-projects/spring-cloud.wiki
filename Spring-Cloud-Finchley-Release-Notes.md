@@ -9,6 +9,7 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Spring Cloud Commons `2.0.0.M9` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/44?closed=1))
  - Spring Cloud Config `2.0.0.M9` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/46?closed=1))
  - Spring Cloud Contract `2.0.0.M8` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/32?closed=1))
+ - Spring Cloud Sleuth `2.0.0.M9` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/45?closed=1))
  - Spring Cloud Netflix `2.0.0.M8` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/60?closed=1))
  - Spring Cloud OpenFeign `2.0.0.M2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/1?closed=1))
  - Spring Cloud Zookeeper `2.0.0.M7` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/20?closed=1))

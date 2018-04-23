@@ -1,10 +1,28 @@
 Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x.y.
 
+# Finchley.RC1
+
+2018-04-?
+ - Based on Spring Boot `2.0.1.RELEASE`
+ - Spring Cloud Bus `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud CloudFoundry `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud Commons `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/46?closed=1))
+ - Spring Cloud Config `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud Consul `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud Contract `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=milestone%3A2.0.0.RC1+is%3Aclosed))
+ - Spring Cloud Gateway `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud Netflix `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud Sleuth `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+ - Spring Cloud Stream `Elmhurst.RELEASE` ([Release Notes](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vElmhurst.RELEASE))
+ - Spring Cloud Task `2.0.0.RC1` ([Blog Post](https://spring.io/blog/2018/04/16/spring-cloud-task-2-0-0-rc1-is-now-available))
+ - Spring Cloud Zookeeper `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
+
 # Finchley.M9
 
 2018-03-22
 
  - Based on Spring Boot `2.0.0.RELEASE`
+ - Spring Cloud Bus `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
  - Spring Cloud Gateway `2.0.0.M9` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/11?closed=1))
  - Spring Cloud Commons `2.0.0.M9` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/44?closed=1))
  - Spring Cloud Config `2.0.0.M9` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/46?closed=1))

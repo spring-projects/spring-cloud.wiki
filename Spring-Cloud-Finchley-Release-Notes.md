@@ -2,7 +2,7 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
 
 # Finchley.RC1
 
-2018-04-?
+2018-04-24
  - Based on Spring Boot `2.0.1.RELEASE`
  - Spring Cloud Bus `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))
  - Spring Cloud CloudFoundry `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/issues?q=is%3Aclosed+milestone%3A2.0.0.RC1))

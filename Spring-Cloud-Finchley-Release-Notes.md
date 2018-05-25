@@ -1,5 +1,20 @@
 Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x.y.
 
+# Finchley.RC2
+
+2018-05-?
+ - Based on Spring Boot `2.0.2.RELEASE`
+ - Spring Cloud Bus `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-bus/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
+ - Spring Cloud Commons `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
+ - Spring Cloud Config `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
+ - Spring Cloud Consul `2.0.0.RC2` (just dependency and documentation updates)
+ - Spring Cloud Contract `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=milestone%3A2.0.0.RC2+is%3Aclosed))
+ - Spring Cloud Gateway `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
+ - Spring Cloud Netflix `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
+ - Spring Cloud Sleuth `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
+ - Spring Cloud Stream `Elmhurst.RELEASE` ([Release Notes](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vElmhurst.RELEASE))
+ - Spring Cloud Task `2.0.0.RELEASE` ([Blog Post](https://spring.io/blog/2018/05/07/spring-cloud-task-2-0-0-release-is-now-available))
+
 # Finchley.RC1
 
 2018-04-24

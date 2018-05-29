@@ -2,7 +2,7 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
 
 # Finchley.RC2
 
-2018-05-?
+2018-05-29
  - Based on Spring Boot `2.0.2.RELEASE`
  - Spring Cloud Bus `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-bus/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
  - Spring Cloud Commons `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
@@ -14,6 +14,7 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Spring Cloud Sleuth `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A2.0.0.RC2))
  - Spring Cloud Stream `Elmhurst.RELEASE` ([Release Notes](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vElmhurst.RELEASE))
  - Spring Cloud Task `2.0.0.RELEASE` ([Blog Post](https://spring.io/blog/2018/05/07/spring-cloud-task-2-0-0-release-is-now-available))
+ - Spring Cloud Function `1.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-function/issues?q=is%3Aclosed+milestone%3A1.0.0.RC2))
 
 # Finchley.RC1
 

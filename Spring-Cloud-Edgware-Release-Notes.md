@@ -31,6 +31,8 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
  - Spring Cloud Netflix `1.4.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=is%3Aclosed+milestone%3A1.4.4.RELEASE))
  - Spring Cloud Consul `1.3.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/issues?q=is%3Aclosed+milestone%3A1.3.3.RELEASE))
 
+# Edgware.SR2
+
 2018-02-09
  - Spring Cloud Bus `1.3.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/26?closed=1))
  - Spring Cloud Config `1.4.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/43?closed=1))

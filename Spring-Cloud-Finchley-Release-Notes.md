@@ -17,7 +17,8 @@ Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x
  - Spring Cloud Netflix `2.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/64?closed=1)) 
  - Spring Cloud Task `2.0.0.RELEASE` ([Blog Post](https://spring.io/blog/2018/05/07/spring-cloud-task-2-0-0-release-is-now-available)) - Spring Cloud Commons `2.0.0.RELEASE` 
  - Spring Cloud Contract `2.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/39?closed=1)) 
- - Spring Cloud Stream `Elmhurst.RELEASE` ([Release Notes](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vElmhurst.RELEASE)) - Spring Cloud Vault `2.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/14?closed=1))
+ - Spring Cloud Stream `Elmhurst.RELEASE` ([Release Notes](https://github.com/spring-cloud/spring-cloud-stream-starters/releases/tag/vElmhurst.RELEASE)) 
+ - Spring Cloud Vault `2.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/14?closed=1))
  - Spring Cloud Bus `2.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/30?closed=1)) 
  - Spring Cloud Openfeign `2.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/3?closed=1))
 

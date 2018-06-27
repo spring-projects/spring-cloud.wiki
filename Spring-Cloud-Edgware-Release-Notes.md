@@ -19,6 +19,27 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
 | spring-cloud-starter-turbine-stream | spring-cloud-starter-netflix-turbine-stream | 
 | spring-cloud-starter-zuul | spring-cloud-starter-netflix-zuul | 
 
+# Edgware.SR4
+2018-?
+
+## All of the projects below have a new optional dependency, `spring-boot-autoconfigure-processor`. See Spring Cloud Commons issue [#377](https://github.com/spring-cloud/spring-cloud-commons/issues/377).
+
+ - Spring Cloud Commons `1.3.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A1.3.4.RELEASE))
+ - Spring Cloud AWS `1.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/23?closed=1))
+ - Spring Cloud Bus `1.3.4.RELEASE`
+ - Spring Cloud Config `1.4.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A1.4.4.RELEASE))
+ - Spring Cloud Netflix `1.4.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=is%3Aclosed+milestone%3A1.4.5.RELEASE))
+ - Spring Cloud Security `1.2.3.RELEASE`
+ - Spring Cloud Consul `1.3.4.RELEASE`
+ - Spring Cloud Zookeeper `1.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/issues?q=is%3Aclosed+milestone%3A1.2.2.RELEASE))
+ - Spring Cloud Sleuth `1.3.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A1.3.4.RELEASE))
+ - Spring Cloud CloudFoundry `1.1.2.RELEASE`
+ - Spring Cloud Contract `1.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A1.2.5.RELEASE))
+ - Spring Cloud Task `1.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-task/issues?q=is%3Aclosed+milestone%3A1.2.3.RELEASE))
+ - Spring Cloud Vault `1.1.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/issues?q=is%3Aclosed+milestone%3A1.1.1))
+ - Spring Cloud Gateway `10.1.RELEASE`
+
+
 # Edgware.SR3
 
 2018-03-27

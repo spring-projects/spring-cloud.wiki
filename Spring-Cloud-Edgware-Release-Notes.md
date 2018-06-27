@@ -22,7 +22,7 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
 # Edgware.SR4
 2018-?
 
-## spring-boot-autoconfigure-processor
+*spring-boot-autoconfigure-processor*
 All of the projects below have a new optional dependency, `spring-boot-autoconfigure-processor`. See Spring Cloud Commons issue [#377](https://github.com/spring-cloud/spring-cloud-commons/issues/377).
 
  - Spring Cloud Commons `1.3.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A1.3.4.RELEASE))

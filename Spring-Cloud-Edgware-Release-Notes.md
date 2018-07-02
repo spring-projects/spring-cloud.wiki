@@ -20,7 +20,7 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
 | spring-cloud-starter-zuul | spring-cloud-starter-netflix-zuul | 
 
 # Edgware.SR4
-2018-?
+2018-06-29
 
 **spring-boot-autoconfigure-processor** - All of the projects below have a new optional dependency, `spring-boot-autoconfigure-processor`. See Spring Cloud Commons issue [#377](https://github.com/spring-cloud/spring-cloud-commons/issues/377).
 
@@ -37,7 +37,8 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
  - Spring Cloud Contract `1.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A1.2.5.RELEASE))
  - Spring Cloud Task `1.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-task/issues?q=is%3Aclosed+milestone%3A1.2.3.RELEASE))
  - Spring Cloud Vault `1.1.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/issues?q=is%3Aclosed+milestone%3A1.1.1))
- - Spring Cloud Gateway `10.1.RELEASE`
+ - Spring Cloud Gateway `1.0.1.RELEASE`
+ - Spring Cloud Function `1.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/7?closed=1))
 
 
 # Edgware.SR3

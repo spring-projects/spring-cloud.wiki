@@ -28,6 +28,7 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
  - Spring Cloud Sleuth `1.3.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A1.3.5.RELEASE))
  - Spring Cloud Contract `1.2.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A1.2.6.RELEASE))
  - Spring Cloud Vault `1.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/issues?q=is%3Aclosed+milestone%3A1.1.2))
+ - Spring Cloud Consul `1.3.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/issues?q=is%3Aclosed+milestone%3A1.3.5.RELEASE))
 
 # Edgware.SR4
 2018-06-29

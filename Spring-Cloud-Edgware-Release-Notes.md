@@ -19,6 +19,16 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
 | spring-cloud-starter-turbine-stream | spring-cloud-starter-netflix-turbine-stream | 
 | spring-cloud-starter-zuul | spring-cloud-starter-netflix-zuul | 
 
+# Edgware.SR5
+2018-10-16
+
+ - Spring Cloud Commons `1.3.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A1.3.5.RELEASE))
+ - Spring Cloud Config `1.4.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A1.4.5.RELEASE))
+ - Spring Cloud Netflix `1.4.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=is%3Aclosed+milestone%3A1.4.6.RELEASE))
+ - Spring Cloud Sleuth `1.3.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A1.3.5.RELEASE))
+ - Spring Cloud Contract `1.2.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A1.2.6.RELEASE))
+ - Spring Cloud Vault `1.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/issues?q=is%3Aclosed+milestone%3A1.1.2))
+
 # Edgware.SR4
 2018-06-29
 

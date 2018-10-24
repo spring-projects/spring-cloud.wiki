@@ -1,5 +1,21 @@
 Spring Cloud Finchley builds on Spring Boot 2.0.x and is not compatible with 1.x.y.
 
+# Finchley.SR2
+
+2018-10-23
+
+ - Based on Spring Boot 2.0.6.RELEASE
+ - Spring Cloud Gateway `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/issues?q=is%3Aclosed+milestone%3A2.0.2.RELEASE)) 
+ - Spring Cloud Sleuth `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A2.0.2.RELEASE)) 
+ - Spring Cloud Config `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A2.0.2.RELEASE)) 
+ - Spring Cloud Netflix `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=milestone%3A2.0.2.RELEASE+is%3Aclosed))  
+ - Spring Cloud Commons `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A2.0.2.RELEASE))
+ - Spring Cloud Contract `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A2.0.2.RELEASE)) 
+ - Spring Cloud Vault `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/issues?q=is%3Aclosed+milestone%3A2.0.2))
+ - Spring Cloud OpenFeign `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/issues?q=is%3Aclosed+milestone%3A2.0.2.RELEASE))
+ - Spring Cloud AWS `2.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-aws/issues?q=is%3Aclosed+milestone%3A2.0.1.RELEASE))
+ - Spring Cloud Cloud Foundry `2.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/issues?q=is%3Aclosed+milestone%3A2.0.1.RELEASE))
+
 # Finchley.SR1
 
 2018-07-31

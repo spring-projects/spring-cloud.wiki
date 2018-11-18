@@ -21,7 +21,7 @@
  - Spring Cloud Dependencies `2.1.0.RC2` 
  - Spring Cloud Gcp `1.1.0.M3` 
  - Spring Cloud Config `2.1.0.M2` 
- - Spring Cloud Contract `2.1.0.M2` 
+ - Spring Cloud Contract `2.1.0.M2` [issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/38?closed=1))
  - Spring Cloud Sleuth `2.1.0.M2` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/54?closed=1))
  - Spring Cloud Build `2.1.0.RC2` 
  - Spring Cloud Security `2.1.0.M1` 

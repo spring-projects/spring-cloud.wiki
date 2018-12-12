@@ -3,6 +3,37 @@
 
 
 
+
+
+# Greenwich.RC1
+
+2018-12-12
+
+ - Spring Cloud Kubernetes `1.0.0.RC1` 
+ - Spring Cloud Security `2.1.0.RC2` 
+ - Spring Cloud Vault `2.1.0.RC1` 
+ - Spring Cloud Commons `2.1.0.RC2` 
+ - Spring Cloud Contract `2.1.0.RC2` 
+ - Spring Cloud Openfeign `2.1.0.RC2` 
+ - Spring Cloud Zookeeper `2.1.0.RC2` 
+ - Spring Cloud Stream `Fishtown.RC2` 
+ - Spring Cloud Starter `Greenwich.RC1` 
+ - Spring Cloud Aws `2.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/24?closed=1))
+ - Spring Cloud Sleuth `2.1.0.RC2` 
+ - Spring Cloud Bus `2.1.0.RC2` 
+ - Spring Cloud Netflix `2.1.0.RC2` 
+ - Spring Cloud Gcp `1.1.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-gcp/milestone/10?closed=1))
+ - Spring Cloud Cloudfoundry `2.1.0.RC2` 
+ - Spring Cloud Build `2.1.0.RC3` 
+ - Spring Cloud Dependencies `Greenwich.RC1` 
+ - Spring Cloud Function `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/13?closed=1))
+ - Spring Cloud Task `2.1.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/29?closed=1))
+ - Spring Cloud Release `Greenwich.RC1` 
+ - Spring Cloud Consul `2.1.0.RC2` 
+ - Spring Cloud Config `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/59?closed=1))
+ - Spring Cloud Gateway `2.1.0.RC2` 
+ - Spring Cloud `Greenwich.RC1` 
+
 # Greenwich.M3
 
 2018-11-19
@@ -60,6 +91,5 @@
  - Spring Cloud Function `2.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/12?closed=1))
  - Spring Cloud Cloudfoundry `2.1.0.M1` 
  - Spring Cloud Starter `Greenwich.M2` 
-
 
 

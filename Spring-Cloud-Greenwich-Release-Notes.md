@@ -9,19 +9,19 @@
 
 2018-12-12
 
- - Spring Cloud Kubernetes `1.0.0.RC1` 
+ - Spring Cloud Kubernetes `1.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/issues?q=is%3Aclosed+milestone%3A1.0.0.RC1))
  - Spring Cloud Security `2.1.0.RC2` 
- - Spring Cloud Vault `2.1.0.RC1` 
- - Spring Cloud Commons `2.1.0.RC2` 
- - Spring Cloud Contract `2.1.0.RC2` 
- - Spring Cloud Openfeign `2.1.0.RC2` 
- - Spring Cloud Zookeeper `2.1.0.RC2` 
+ - Spring Cloud Vault `2.1.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/27?closed=1))
+ - Spring Cloud Commons `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
+ - Spring Cloud Contract `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
+ - Spring Cloud Openfeign `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
+ - Spring Cloud Zookeeper `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
  - Spring Cloud Stream `Fishtown.RC2` 
  - Spring Cloud Starter `Greenwich.RC1` 
  - Spring Cloud Aws `2.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/24?closed=1))
- - Spring Cloud Sleuth `2.1.0.RC2` 
- - Spring Cloud Bus `2.1.0.RC2` 
- - Spring Cloud Netflix `2.1.0.RC2` 
+ - Spring Cloud Sleuth `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
+ - Spring Cloud Bus `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-bus/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
+ - Spring Cloud Netflix `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
  - Spring Cloud Gcp `1.1.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-gcp/milestone/10?closed=1))
  - Spring Cloud Cloudfoundry `2.1.0.RC2` 
  - Spring Cloud Build `2.1.0.RC3` 
@@ -29,9 +29,9 @@
  - Spring Cloud Function `2.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/13?closed=1))
  - Spring Cloud Task `2.1.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/29?closed=1))
  - Spring Cloud Release `Greenwich.RC1` 
- - Spring Cloud Consul `2.1.0.RC2` 
- - Spring Cloud Config `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/59?closed=1))
- - Spring Cloud Gateway `2.1.0.RC2` 
+ - Spring Cloud Consul `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/59?closed=1))
+ - Spring Cloud Config `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
+ - Spring Cloud Gateway `2.1.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-config/issues?q=is%3Aclosed+milestone%3A2.1.0.RC1))
  - Spring Cloud `Greenwich.RC1` 
 
 # Greenwich.M3

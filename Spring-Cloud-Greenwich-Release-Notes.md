@@ -1,11 +1,7 @@
-
-
-
-
-
-
-
 # Greenwich.RC1
+
+Spring Cloud Finchley builds on Spring Boot 2.1.x and is not compatible with 2.0.x or 1.x.y.
+
 
 2018-12-12
 

@@ -5,6 +5,8 @@
 
 2018-12-21
 
+See all issues assigned to Greenwich.RC2 at the [Github Project](https://github.com/orgs/spring-cloud/projects/12)
+
  - Spring Cloud Security `2.1.0.RC3` 
  - Spring Cloud Vault `2.1.0.RC1` 
  - Spring Cloud Contract `2.1.0.RC3` 

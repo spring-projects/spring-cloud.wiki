@@ -7,17 +7,17 @@
 
 See all issues assigned to Greenwich.RC2 at the [Github Project](https://github.com/orgs/spring-cloud/projects/12)
 
- - Spring Cloud Security `2.1.0.RC3` 
+ - Spring Cloud Security `2.1.0.RC3` ([issues](https://github.com/spring-cloud/spring-cloud-security/issues?q=is%3Aclosed+milestone%3A2.1.0.RC3))
  - Spring Cloud Vault `2.1.0.RC1` 
- - Spring Cloud Contract `2.1.0.RC3` 
+ - Spring Cloud Contract `2.1.0.RC3` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/46?closed=1))
  - Spring Cloud Kubernetes `1.0.0.RC2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/8?closed=1))
  - Spring Cloud Commons `2.1.0.RC2` 
  - Spring Cloud Zookeeper `2.1.0.RC2` 
- - Spring Cloud Openfeign `2.1.0.RC3` 
+ - Spring Cloud Openfeign `2.1.0.RC3` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/issues?q=is%3Aclosed+milestone%3A2.1.0.RC3))
  - Spring Cloud Aws `2.1.0.RC1` 
  - Spring Cloud Starter `Greenwich.RC2` 
  - Spring Cloud Bus `2.1.0.RC3` 
- - Spring Cloud Sleuth `2.1.0.RC3` 
+ - Spring Cloud Sleuth `2.1.0.RC3` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=is%3Aclosed+milestone%3A2.1.0.RC3))
  - Spring Cloud Netflix `2.1.0.RC3` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/73?closed=1))
  - Spring Cloud Stream `Fishtown.RC4` 
  - Spring Cloud Gcp `1.1.0.RC2` 

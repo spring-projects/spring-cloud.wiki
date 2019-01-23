@@ -14,7 +14,7 @@ For a complete list of the issues resolved in this release see the [Greenwich.RE
  - Spring Cloud Zookeeper `2.1.0.RELEASE` 
  - Spring Cloud Cloudfoundry `2.1.0.RELEASE` 
  - Spring Cloud Aws `2.1.0.RELEASE` 
- - Spring Cloud Task `2.1.0.RELEASE` ([Announcement](https://spring.io/blog/2019/01/22/spring-cloud-task-2-1-0-ga-is-now-available)
+ - Spring Cloud Task `2.1.0.RELEASE` ([Announcement](https://spring.io/blog/2019/01/22/spring-cloud-task-2-1-0-ga-is-now-available))
  - Spring Cloud Kubernetes `1.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/9?closed=1))
  - Spring Cloud Contract `2.1.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/48?closed=1))
  - Spring Cloud Security `2.1.0.RELEASE` 

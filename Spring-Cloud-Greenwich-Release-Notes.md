@@ -2,7 +2,7 @@
 
 2019-01-22
 
-For a complete list of the issues resolved in this release see the [Greenwich GitHub Project](https://github.com/orgs/spring-cloud/projects/19).
+For a complete list of the issues resolved in this release see the [Greenwich.RELEASE GitHub Project](https://github.com/orgs/spring-cloud/projects/19).
 
  - Spring Cloud Sleuth `2.1.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/58?closed=1))
  - Spring Cloud Gcp `1.1.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gcp/milestone/9?closed=1))

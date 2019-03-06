@@ -28,7 +28,7 @@
  - Spring Cloud Function `2.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/17?closed=1))
  - Spring Cloud Starter `Greenwich.SR1` 
  - Spring Cloud Config `2.1.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/61?closed=1))
- - Spring Cloud Security `2.1.2.RELEASE` 
+ - Spring Cloud Security `2.1.2.RELEASE` ([2.1.1 issues + documentation fixes](https://github.com/spring-cloud/spring-cloud-security/issues?q=is%3Aclosed+milestone%3A2.1.1.RELEASE))
 
 
 # Greenwich.RELEASE

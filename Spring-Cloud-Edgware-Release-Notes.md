@@ -40,7 +40,7 @@ A number of starters did not follow normal Spring Cloud naming conventions. In E
  - Spring Cloud Build `1.3.13.RELEASE` 
  - Spring Cloud Vault `1.1.3.RELEASE` (upgraded to Vault 1.1.3)
  - Spring Cloud Zookeeper `1.2.3.RELEASE` 
- - Spring Cloud Contract `1.2.7.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A1.2.7.RELEASE)
+ - Spring Cloud Contract `1.2.7.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/issues?q=is%3Aclosed+milestone%3A1.2.7.RELEASE))
  - Spring Cloud Aws `1.2.4.RELEASE` 
  - Spring Cloud Consul `1.3.6.RELEASE` 
  - Spring Cloud Cloudfoundry `1.1.3.RELEASE` 

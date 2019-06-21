@@ -1,6 +1,38 @@
 
 
 
+
+
+# Greenwich.SR2
+
+2019-06-21
+
+ - Spring Cloud Task `2.1.2.RELEASE` 
+ - Spring Cloud Config `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/66?closed=1))
+ - Spring Cloud Stream `Fishtown.SR3` ([issues](https://github.com/spring-cloud/spring-cloud-stream/milestone/60?closed=1))
+ - Spring Cloud `Greenwich.SR2` 
+ - Spring Cloud Sleuth `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/62?closed=1))
+ - Spring Cloud Commons `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/61?closed=1))
+ - Spring Cloud Openfeign `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/12?closed=1))
+ - Spring Cloud Release `Greenwich.SR2` 
+ - Spring Cloud Kubernetes `1.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/11?closed=1))
+ - Spring Cloud Aws `2.1.2.RELEASE` 
+ - Spring Cloud Vault `2.1.2.RELEASE` 
+ - Spring Cloud Function `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/18?closed=1))
+ - Spring Cloud Bus `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/37?closed=1))
+ - Spring Cloud Build `2.1.6.RELEASE` 
+ - Spring Cloud Zookeeper `2.1.2.RELEASE` 
+ - Spring Cloud Dependencies `Greenwich.SR2` 
+ - Spring Cloud Gcp `1.1.2.RELEASE` 
+ - Spring Cloud Contract `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/51?closed=1))
+ - Spring Cloud Consul `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/41?closed=1))
+ - Spring Cloud Security `2.1.3.RELEASE` 
+ - Spring Cloud Gateway `2.1.2.RELEASE` 
+ - Spring Cloud Cloudfoundry `2.1.2.RELEASE` 
+ - Spring Cloud Netflix `2.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/76?closed=1))
+ - Spring Cloud Starter `Greenwich.SR2` 
+
+
 # Greenwich.SR1
 
 2019-03-05

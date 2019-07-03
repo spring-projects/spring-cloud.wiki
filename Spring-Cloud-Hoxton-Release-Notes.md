@@ -1,0 +1,33 @@
+
+
+
+# Hoxton.M1
+
+2019-07-03
+
+ - Spring Cloud Commons `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/59?closed=1))
+ - Spring Cloud Build `2.2.0.M3` 
+ - Spring Cloud Contract `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/50?closed=1))
+ - Spring Cloud Cloudfoundry `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/13?closed=1))
+ - Spring Cloud Openfeign `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/13?closed=1))
+ - Spring Cloud Security `2.2.0.M1` 
+ - Spring Cloud Config `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/63?closed=1))
+ - Spring Cloud Starter `Hoxton.M1` 
+ - Spring Cloud Stream `Horsham.M2` 
+ - Spring Cloud Aws `2.2.0.M1` 
+ - Spring Cloud Bus `2.2.0.M1` 
+ - Spring Cloud Zookeeper `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/26?closed=1))
+ - Spring Cloud Task `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/35?closed=1))
+ - Spring Cloud Gateway `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/25?closed=1))
+ - Spring Cloud Sleuth `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/57?closed=1))
+ - Spring Cloud Consul `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/40?closed=1))
+ - Spring Cloud `Hoxton.M1` 
+ - Spring Cloud Netflix `2.2.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/77?closed=1))
+ - Spring Cloud Gcp `1.2.0.M1` 
+ - Spring Cloud Function `3.0.0.M1` 
+ - Spring Cloud Dependencies `2.2.0.M3` 
+ - Spring Cloud Release `Hoxton.M1` 
+ - Spring Cloud Vault `2.2.0.M1` 
+ - Spring Cloud Kubernetes `1.1.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/12?closed=1))
+
+

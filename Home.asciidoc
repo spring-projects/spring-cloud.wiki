@@ -28,3 +28,5 @@ See the following release notes for upgrade instructions and "new and noteworthy
 - link:Spring-Cloud-Finchley-Release-Notes[Finchley]
 
 - link:Spring-Cloud-Greenwich-Release-Notes[Greenwich]
+
+- link:Spring-Cloud-Greenwich-Release-Notes[Hoxton]

@@ -29,4 +29,4 @@ See the following release notes for upgrade instructions and "new and noteworthy
 
 - link:Spring-Cloud-Greenwich-Release-Notes[Greenwich]
 
-- link:Spring-Cloud-Greenwich-Release-Notes[Hoxton]
+- link:Spring-Cloud-Hoxton-Release-Notes[Hoxton]

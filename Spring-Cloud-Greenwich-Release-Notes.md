@@ -3,6 +3,40 @@
 
 
 
+
+
+# Greenwich.SR3
+
+2019-09-10
+
+ - Spring Cloud Commons `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/62?closed=1))
+ - Spring Cloud Openfeign `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/14?closed=1))
+ - Spring Cloud Security `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-security/milestone/22?closed=1))
+ - Spring Cloud Stream `Fishtown.SR4` 
+ - Spring Cloud Kubernetes `1.0.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/13?closed=1))
+ - Spring Cloud Build `2.1.7.RELEASE` 
+ - Spring Cloud Zookeeper `2.1.3.RELEASE` 
+ - Spring Cloud Gateway `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/26?closed=1))
+ - Spring Cloud Dependencies `Greenwich.SR3` 
+ - Spring Cloud Netflix `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/81?closed=1))
+ - Spring Cloud Bus `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/40?closed=1))
+ - Spring Cloud Dependencies Parent `2.1.7.RELEASE` 
+ - Spring Cloud Task `2.1.3.RELEASE` 
+ - Spring Cloud Starter `Greenwich.SR3` 
+ - Spring Cloud Cloudfoundry `2.1.3.RELEASE` 
+ - Spring Cloud `Greenwich.SR3` 
+ - Spring Cloud Vault `2.1.3.RELEASE` 
+ - Spring Cloud Config `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/68?closed=1))
+ - Spring Cloud Release `Greenwich.SR3` 
+ - Spring Cloud Function `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/18?closed=1))
+ - Spring Cloud Consul `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/42?closed=1))
+ - Spring Cloud Starter Parent `Greenwich.SR3` 
+ - Spring Cloud Gcp `1.1.3.RELEASE` 
+ - Spring Cloud Sleuth `2.1.3.RELEASE` 
+ - Spring Cloud Aws `2.1.3.RELEASE` 
+ - Spring Cloud Contract `2.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/53?closed=1))
+
+
 # Greenwich.SR2
 
 2019-06-21

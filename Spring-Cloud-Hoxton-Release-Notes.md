@@ -3,6 +3,42 @@
 
 
 
+
+
+# Hoxton.M3
+
+2019-10-03
+
+ - Spring Cloud Config `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/69?closed=1))
+ - Spring Cloud Cloudfoundry `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/14?closed=1))
+ - Spring Cloud Cli `2.2.0.M2` 
+ - Spring Cloud Dependencies `Hoxton.M3` 
+ - Spring Cloud Zookeeper `2.2.0.M3` 
+ - Spring Cloud Starter Parent `Hoxton.M3` 
+ - Spring Cloud Aws `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/26?closed=1))
+ - Spring Cloud Gateway `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/29?closed=1))
+ - Spring Cloud Netflix `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/84?closed=1))
+ - Spring Cloud Kubernetes `1.1.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/15?closed=1))
+ - Spring Cloud Starter `Hoxton.M3` 
+ - Spring Cloud Task `2.2.0.M2` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/40?closed=1))
+ - Spring Cloud Build `2.2.0.M6` 
+ - Spring Cloud Commons `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/64?closed=1))
+ - Spring Cloud Contract `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/55?closed=1))
+ - Spring Cloud Openfeign `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/16?closed=1))
+ - Spring Cloud Security `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-security/milestone/21?closed=1))
+ - Spring Cloud Bus `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/42?closed=1))
+ - Spring Cloud Stream `Horsham.M4` ([issues](https://github.com/spring-cloud/spring-cloud-stream/milestone/64?closed=1))
+ - Spring Cloud `Hoxton.M3` 
+ - Spring Cloud Sleuth `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/65?closed=1))
+ - Spring Cloud Circuitbreaker `1.0.0.M1` 
+ - Spring Cloud Consul `2.2.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/44?closed=1))
+ - Spring Cloud Vault `2.2.0.M3` 
+ - Spring Cloud Gcp `1.2.0.M3` 
+ - Spring Cloud Function `3.0.0.M3` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/23?closed=1))
+ - Spring Cloud Release `Hoxton.M3` 
+ - Spring Cloud Dependencies Parent `2.2.0.M6` 
+
+
 # Hoxton.M2
 
 2019-08-15
@@ -62,4 +98,3 @@
  - Spring Cloud Release `Hoxton.M1` 
  - Spring Cloud Vault `2.2.0.M1` 
  - Spring Cloud Kubernetes `1.1.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/12?closed=1))
-

@@ -5,6 +5,42 @@
 
 
 
+
+
+# Hoxton.RC1
+
+2019-10-24
+
+ - Spring Cloud Vault `2.2.0.RC1` 
+ - Spring Cloud Circuitbreaker `1.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/2?closed=1))
+ - Spring Cloud Gateway `2.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/30?closed=1))
+ - Spring Cloud Cli `2.2.0.RC1` 
+ - Spring Cloud Zookeeper `2.2.0.RC1` 
+ - Spring Cloud Aws `2.2.0.RC1` 
+ - Spring Cloud Sleuth `2.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/68?closed=1))
+ - Spring Cloud Starter `Hoxton.RC1` 
+ - Spring Cloud Build `2.2.0.RC1` 
+ - Spring Cloud Config `2.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/71?closed=1))
+ - Spring Cloud Starter Parent `Hoxton.RC1` 
+ - Spring Cloud Gcp `1.2.0.RC1` 
+ - Spring Cloud Contract `2.2.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/57?closed=1))
+ - Spring Cloud Dependencies Parent `2.2.0.RC1` 
+ - Spring Cloud Bus `2.2.0.RC1` 
+ - Spring Cloud Consul `2.2.0.RC1` 
+ - Spring Cloud Stream `Horsham.RC1` 
+ - Spring Cloud Kubernetes `1.1.0.RC1` 
+ - Spring Cloud Commons `2.2.0.RC1` 
+ - Spring Cloud Openfeign `2.2.0.RC1` 
+ - Spring Cloud Task `2.2.0.RC1` 
+ - Spring Cloud Dependencies `Hoxton.RC1` 
+ - Spring Cloud Release `Hoxton.RC1` 
+ - Spring Cloud Netflix `2.2.0.RC1` 
+ - Spring Cloud `Hoxton.RC1` 
+ - Spring Cloud Cloudfoundry `2.2.0.RC1` 
+ - Spring Cloud Function `3.0.0.RC1` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/24?closed=1))
+ - Spring Cloud Security `2.2.0.RC1` 
+
+
 # Hoxton.M3
 
 2019-10-03

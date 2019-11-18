@@ -5,6 +5,40 @@
 
 
 
+
+
+# Greenwich.SR4
+
+2019-11-18
+
+ - Spring Cloud Security `2.1.5.RELEASE` 
+ - Spring Cloud Starter `Greenwich.SR4` 
+ - Spring Cloud Kubernetes `1.0.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/16?closed=1))
+ - Spring Cloud Commons `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/65?closed=1))
+ - Spring Cloud Openfeign `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/17?closed=1))
+ - Spring Cloud Dependencies Parent `2.1.9.RELEASE` 
+ - Spring Cloud Stream `Fishtown.SR4` 
+ - Spring Cloud Contract `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/56?closed=1))
+ - Spring Cloud Consul `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/43?closed=1))
+ - Spring Cloud Vault `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/34?closed=1))
+ - Spring Cloud Dependencies `Greenwich.SR4` 
+ - Spring Cloud Zookeeper `2.1.4.RELEASE` 
+ - Spring Cloud Task `2.1.3.RELEASE` 
+ - Spring Cloud Bus `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/41?closed=1))
+ - Spring Cloud Release `Greenwich.SR4` 
+ - Spring Cloud Cloudfoundry `2.1.4.RELEASE` 
+ - Spring Cloud Build `2.1.9.RELEASE` 
+ - Spring Cloud Netflix `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/83?closed=1))
+ - Spring Cloud `Greenwich.SR4` 
+ - Spring Cloud Sleuth `2.1.6.RELEASE` 
+ - Spring Cloud Config `2.1.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/70?closed=1))
+ - Spring Cloud Gateway `2.1.4.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/28?closed=1))
+ - Spring Cloud Function `2.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/18?closed=1))
+ - Spring Cloud Gcp `1.1.4.RELEASE` 
+ - Spring Cloud Starter Parent `Greenwich.SR4` 
+ - Spring Cloud Aws `2.1.4.RELEASE` 
+
+
 # Greenwich.SR3
 
 2019-09-10

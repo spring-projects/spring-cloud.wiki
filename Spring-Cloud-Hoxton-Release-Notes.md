@@ -1,3 +1,40 @@
+
+
+
+# Hoxton.SR1
+
+2019-12-20
+
+ - Spring Cloud Config `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/74?closed=1))
+ - Spring Cloud Cloudfoundry `2.2.0.RELEASE` 
+ - Spring Cloud `Hoxton.SR1` 
+ - Spring Cloud Vault `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/36?closed=1))
+ - Spring Cloud Aws `2.2.1.RELEASE` 
+ - Spring Cloud Bus `2.2.0.RELEASE` 
+ - Spring Cloud Cli `2.2.1.RELEASE` 
+ - Spring Cloud Gcp `1.2.1.RELEASE` 
+ - Spring Cloud Contract `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/61?closed=1))
+ - Spring Cloud Consul `2.2.1.RELEASE` 
+ - Spring Cloud Dependencies Parent `2.2.1.RELEASE` 
+ - Spring Cloud Starter `Hoxton.SR1` 
+ - Spring Cloud Build `2.2.1.RELEASE` 
+ - Spring Cloud Dependencies `Hoxton.SR1` 
+ - Spring Cloud Starter Parent `Hoxton.SR1` 
+ - Spring Cloud Sleuth `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/72?closed=1))
+ - Spring Cloud Commons `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/70?closed=1))
+ - Spring Cloud Openfeign `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/21?closed=1))
+ - Spring Cloud Zookeeper `2.2.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/27?closed=1))
+ - Spring Cloud Kubernetes `1.1.1.RELEASE` 
+ - Spring Cloud Release `Hoxton.SR1` 
+ - Spring Cloud Security `2.2.0.RELEASE` 
+ - Spring Cloud Circuitbreaker `1.0.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/1?closed=1))
+ - Spring Cloud Stream `Horsham.SR1` ([issues](https://github.com/spring-cloud/spring-cloud-stream/milestone/68?closed=1))
+ - Spring Cloud Gateway `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/34?closed=1))
+ - Spring Cloud Netflix `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/85?closed=1))
+ - Spring Cloud Function `3.0.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-function/milestone/27?closed=1))
+ - Spring Cloud Task `2.2.2.RELEASE` 
+
+
 # Hoxton.RELEASE
 
 2019-11-26

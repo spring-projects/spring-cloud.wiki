@@ -3,6 +3,11 @@
 
 # Hoxton.SR1
 
+## Known Issues
+The ordering of property sources in the property source loader can affect the ordering of property sources returned from config server (https://github.com/spring-cloud/spring-cloud-commons/issues/668).
+
+
+## Versions included in Hoxton.SR1
 2019-12-20
 
  - Spring Cloud Config `2.2.1.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/74?closed=1))

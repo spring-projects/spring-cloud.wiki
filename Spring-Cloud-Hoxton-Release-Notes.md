@@ -3,7 +3,7 @@
 
 # Hoxton.SR1
 
-## Known Issues
+## Known Issues with Hoxton.SR1
 The ordering of property sources in the property source loader can affect the ordering of property sources returned from config server (https://github.com/spring-cloud/spring-cloud-commons/issues/668).
 
 

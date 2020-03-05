@@ -2,31 +2,31 @@
 
 2020-03-05
 
- - Spring Cloud Aws `2.2.1.RELEASE` 
- - Spring Cloud Vault `2.2.2.RELEASE` 
- - Spring Cloud Circuitbreaker `1.0.2.RELEASE` 
+ - Spring Cloud Aws `2.2.1.RELEASE`
+ - Spring Cloud Vault `2.2.2.RELEASE`  ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/37?closed=1))
+ - Spring Cloud Circuitbreaker `1.0.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/4?closed=1)) 
  - Spring Cloud Cli `2.2.1.RELEASE` 
- - Spring Cloud Gateway `2.2.2.RELEASE`
+ - Spring Cloud Gateway `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/35?closed=1))
  - Spring Cloud Zookeeper `2.2.1.RELEASE` 
  - Spring Cloud Starter `Hoxton.SR3` 
  - Spring Cloud Build `2.2.3.RELEASE`
- - Spring Cloud Config `2.2.2.RELEASE`
+ - Spring Cloud Config `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/75?closed=1))
  - Spring Cloud Dependencies Parent `2.2.2.RELEASE` 
  - Spring Cloud Starter `Hoxton.SR3` 
  - Spring Cloud Starter Parent `Hoxton.SR3`
- - Spring Cloud Sleuth `2.2.2.RELEASE`
- - Spring Cloud Contract `2.2.2.RELEASE`
+ - Spring Cloud Sleuth `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/73?closed=1))
+ - Spring Cloud Contract `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/62?closed=1))
  - Spring Cloud Gcp `1.2.2.RELEASE` 
  - Spring Cloud Bus `2.2.1.RELEASE` 
  - Spring Cloud Consul `2.2.2.RELEASE` 
- - Spring Cloud Stream `Horsham.SR3` 
- - Spring Cloud Kubernetes `1.1.2.RELEASE`
+ - Spring Cloud Stream `Horsham.SR3` ([issues](https://github.com/spring-cloud/spring-cloud-stream/milestone/71?closed=1))
+ - Spring Cloud Kubernetes `1.1.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/18?closed=1))
  - Spring Cloud Release `Hoxton.SR3`  
- - Spring Cloud Openfeign `2.2.2.RELEASE` 
- - Spring Cloud Commons `2.2.2.RELEASE` 
+ - Spring Cloud Openfeign `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/22?closed=1))
+ - Spring Cloud Commons `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/71?closed=1))
  - Spring Cloud Task `2.2.3.RELEASE`
  - Spring Cloud Function `3.0.3.RELEASE`
- - Spring Cloud Netflix `2.2.2.RELEASE` 
+ - Spring Cloud Netflix `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/86?closed=1))
  - Spring Cloud Security `2.2.1.RELEASE` 
  - Spring Cloud Release `Hoxton.SR3` 
  - Spring Cloud Cloudfoundry `2.2.1.RELEASE` 

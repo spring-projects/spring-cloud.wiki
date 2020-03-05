@@ -12,13 +12,16 @@
  - Spring Cloud Build `2.2.3.RELEASE`
  - Spring Cloud Config `2.2.2.RELEASE`
  - Spring Cloud Dependencies Parent `2.2.2.RELEASE` 
+ - Spring Cloud Starter `Hoxton.SR3` 
+ - Spring Cloud Starter Parent `Hoxton.SR3`
  - Spring Cloud Sleuth `2.2.2.RELEASE`
  - Spring Cloud Contract `2.2.2.RELEASE`
  - Spring Cloud Gcp `1.2.2.RELEASE` 
  - Spring Cloud Bus `2.2.1.RELEASE` 
  - Spring Cloud Consul `2.2.2.RELEASE` 
  - Spring Cloud Stream `Horsham.SR3` 
- - Spring Cloud Kubernetes `1.1.2.RELEASE` 
+ - Spring Cloud Kubernetes `1.1.2.RELEASE`
+ - Spring Cloud Release `Hoxton.SR3`  
  - Spring Cloud Openfeign `2.2.2.RELEASE` 
  - Spring Cloud Commons `2.2.2.RELEASE` 
  - Spring Cloud Task `2.2.3.RELEASE`

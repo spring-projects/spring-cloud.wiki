@@ -1,5 +1,9 @@
 # Hoxton.SR3
 
+### Breaking Changes
+
+The writable `env` endpoint has been disabled by default. To re-enable this please set `management.endpoint.env.post.enabled=true`. Please make sure this endpoint is not publicly available.
+
 2020-03-05
 
  - Spring Cloud Aws `2.2.1.RELEASE`

@@ -1,0 +1,27 @@
+
+
+
+# 2020.0.0-M1
+
+2020-04-16
+
+ - Spring Cloud Netflix `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/88?closed=1))
+ - Spring Cloud Function `3.1.0.M1` 
+ - Spring Cloud Sleuth `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/74?closed=1))
+ - Spring Cloud Consul `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/47?closed=1))
+ - Spring Cloud Kubernetes `2.0.0.M1` 
+ - Spring Cloud Gateway `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/36?closed=1))
+ - Spring Cloud Circuitbreaker `2.0.0.M1` 
+ - Spring Cloud Contract `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/63?closed=1))
+ - Spring Cloud Starter Build `2020.0.0-M1` 
+ - Spring Cloud Config `3.0.0.M1` 
+ - Spring Cloud Build `3.0.0.M1` 
+ - Spring Cloud Cloudfoundry `3.0.0.M1` 
+ - Spring Cloud Security `3.0.0.M1` 
+ - Spring Cloud Bus `3.0.0.M1` 
+ - Spring Cloud Vault `3.0.0.M1` 
+ - Spring Cloud Zookeeper `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/28?closed=1))
+ - Spring Cloud Commons `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/72?closed=1))
+ - Spring Cloud Openfeign `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/23?closed=1))
+
+

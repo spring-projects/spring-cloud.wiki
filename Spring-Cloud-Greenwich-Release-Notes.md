@@ -9,6 +9,17 @@
 
 
 
+
+
+# Greenwich.SR6
+
+2020-05-15
+
+ - Spring Cloud Starter Build `Greenwich.SR6` 
+ - Spring Cloud Config `2.1.8.RELEASE` 
+ - Spring Cloud Commons `2.1.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/74?closed=1))
+
+
 # Greenwich.SR5
 
 2020-02-01

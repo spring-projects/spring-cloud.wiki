@@ -1,11 +1,8 @@
-
-
-
-
-
 # Hoxton.SR5
 
 2020-05-29
+
+[All Issues](https://github.com/orgs/spring-cloud/projects/38)
 
  - Spring Cloud Contract `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/64?closed=1))
  - Spring Cloud Kubernetes `1.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/19?closed=1))

@@ -1,6 +1,8 @@
 
 # 2020.0.0-M2
 
+[All Issues](https://github.com/orgs/spring-cloud/projects/39)
+
 2020-05-29
 
  - Spring Cloud Netflix `3.0.0-M2` 

@@ -1,3 +1,31 @@
+
+
+
+# Hoxton.SR6
+
+2020-06-23
+
+ - Spring Cloud Contract `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/64?closed=1))
+ - Spring Cloud Kubernetes `1.1.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/19?closed=1))
+ - Spring Cloud Starter Build `Hoxton.SR6` 
+ - Spring Cloud Cloudfoundry `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/15?closed=1))
+ - Spring Cloud Build `2.3.0.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-build/milestone/28?closed=1))
+ - Spring Cloud Commons `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/73?closed=1))
+ - Spring Cloud Netflix `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/89?closed=1))
+ - Spring Cloud Consul `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/48?closed=1))
+ - Spring Cloud Config `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/76?closed=1))
+ - Spring Cloud Gateway `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/37?closed=1))
+ - Spring Cloud Gcp `1.2.3.RELEASE` 
+ - Spring Cloud Zookeeper `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/29?closed=1))
+ - Spring Cloud Vault `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/39?closed=1))
+ - Spring Cloud Circuitbreaker `1.0.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/5?closed=1))
+ - Spring Cloud Bus `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/44?closed=1))
+ - Spring Cloud Security `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-security/milestone/24?closed=1))
+ - Spring Cloud Openfeign `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/24?closed=1))
+ - Spring Cloud Aws `2.2.2.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/28?closed=1))
+ - Spring Cloud Sleuth `2.2.3.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/75?closed=1))
+
+
 # Hoxton.SR5
 
 2020-05-29

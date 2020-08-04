@@ -7,6 +7,8 @@
 
 2020-07-31
 
+See all of the included issues and pull requests at the [Github project](https://github.com/orgs/spring-cloud/projects/41).
+
  - Spring Cloud Starter Build `Hoxton.SR7` 
  - Spring Cloud Cloudfoundry `2.2.3.RELEASE` 
  - Spring Cloud Kubernetes `1.1.5.RELEASE` 

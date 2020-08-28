@@ -1,13 +1,8 @@
-
-
-
-
-
-
-
 # Hoxton.SR8
 
 2020-08-28
+
+See all of the included issues and pull requests at the [GitHub project](https://github.com/orgs/spring-cloud/projects/44). Hoxton.SR8 is compatible with Spring Boot 2.3.x and 2.2.x.
 
  - Spring Cloud Starter Build `Hoxton.SR8` 
  - Spring Cloud Netflix `2.2.5.RELEASE` 

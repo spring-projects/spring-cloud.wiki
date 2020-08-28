@@ -3,6 +3,25 @@
 
 
 
+
+
+# Hoxton.SR8
+
+2020-08-28
+
+ - Spring Cloud Starter Build `Hoxton.SR8` 
+ - Spring Cloud Netflix `2.2.5.RELEASE` 
+ - Spring Cloud Openfeign `2.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/27?closed=1))
+ - Spring Cloud Config `2.2.5.RELEASE` 
+ - Spring Cloud Aws `2.2.4.RELEASE` 
+ - Spring Cloud Kubernetes `1.1.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/22?closed=1))
+ - Spring Cloud Gateway `2.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/41?closed=1))
+ - Spring Cloud Gcp `1.2.5.RELEASE` 
+ - Spring Cloud Commons `2.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/78?closed=1))
+ - Spring Cloud Sleuth `2.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/80?closed=1))
+ - Spring Cloud Vault `2.2.5.RELEASE` 
+
+
 # Hoxton.SR7
 
 2020-07-31

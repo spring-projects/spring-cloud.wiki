@@ -30,3 +30,5 @@ See the following release notes for upgrade instructions and "new and noteworthy
 - link:Spring-Cloud-Greenwich-Release-Notes[Greenwich]
 
 - link:Spring-Cloud-Hoxton-Release-Notes[Hoxton]
+
+- link:https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-2020.0-Release-Notes[2020.0 (code name ilford)]

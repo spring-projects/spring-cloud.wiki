@@ -1,1 +1,1 @@
-i was linked here, but there's no content :)
+i was linked here, from https://spring.io/blog/2020/10/07/spring-cloud-2020-0-0-m4-aka-ilford-is-available but there's no content :)

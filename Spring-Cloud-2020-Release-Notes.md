@@ -1,1 +1,1 @@
-i was linked here, from https://spring.io/blog/2020/10/07/spring-cloud-2020-0-0-m4-aka-ilford-is-available but there's no content :)
+https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-2020.0-Release-Notes

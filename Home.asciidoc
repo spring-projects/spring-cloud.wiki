@@ -1,3 +1,12 @@
+# NOTICE
+
+This wiki is no longer updated and is here for historical purposes. 
+
+Please see 
+https://github.com/spring-cloud/spring-cloud-release/wiki for up to date information.
+
+---
+
 Spring Cloud provides tools for developers to quickly build some of
 the common patterns in distributed systems (e.g. configuration
 management, service discovery, circuit breakers, intelligent routing,

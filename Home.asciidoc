@@ -22,7 +22,7 @@ See https://projects.spring.io/spring-cloud[projects.spring.io/spring-cloud] for
 
 == Release Notes
 
-See the following release notes for upgrade instructions and "new and noteworthy" features:
+See the following release notes for upgrade instructions and "new and noteworthy" features (newer release trains at the end):
 
 - link:Spring-Cloud-Angel-Release-Notes[Angel]
 
@@ -38,6 +38,6 @@ See the following release notes for upgrade instructions and "new and noteworthy
 
 - link:Spring-Cloud-Greenwich-Release-Notes[Greenwich]
 
-- link:Spring-Cloud-Hoxton-Release-Notes[Hoxton]
+- link:https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-Hoxton-Release-Notes[Hoxton]
 
 - link:https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-2020.0-Release-Notes[2020.0 (code name ilford)]
